@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-15",
+  "scope": "F0-F3 and technical F5 complete; reader validation and final freeze acceptance pending",
+  "packet_id": "feedback-v1-9225fbed8596b0ce",
+  "template_version": "1.0.0",
+  "full_suite": {
+    "passed": 1583,
+    "skipped": 1,
+    "warnings": 63,
+    "seconds": 442.05,
+    "log_path": "outputs/feedback_text/20261115_execution/full_suite_retry.txt",
+    "log_sha256": "edee969668ad9fef25513c89f449e7fbfc86c3d8745f1ab18a11b96285d58ab7",
+    "initial_attempt": "938 passed and 642 setup errors: missing C:/Temp; created parent and restarted",
+    "timing": "Full suite began before final LF-only serialization change; subsequent focused and browser checks passed"
+  },
+  "focused": {
+    "passed": 40,
+    "failed": 0,
+    "junit_sha256": "52f8369c6b19682252c5a7eb3e28941d3201d167ef45954519ed8726d124964b"
+  },
+  "browser": {
+    "passed": true,
+    "cards": 8,
+    "real_video_contexts": 4,
+    "checks": [
+      "blank initial answers",
+      "persistence",
+      "download",
+      "mobile layout",
+      "missing packet",
+      "stale packet",
+      "blocked storage"
+    ]
+  },
+  "independent_audit": {
+    "passed": true,
+    "checks": 5260,
+    "mismatches": 0,
+    "failures": [],
+    "report_count": 380,
+    "episode_count": 115,
+    "retained_seconds": 163.99999999999991,
+    "scope": "Fidelity to saved inputs, not movement accuracy; reader review pending"
+  },
+  "original_inputs_unchanged": 54,
+  "review": {
+    "important_finding": "Missing/forged input hashes accepted by independent audit",
+    "resolution": "Require independently verified expected hashes; absent/forged negative tests pass",
+    "unresolved_important_findings": 0
+  },
+  "actual_reader_responses": 0,
+  "method_changed": false,
+  "commit_push": "Not performed; local working tree"
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Exact delivered evidence/frozen protocol/code bytes; living work docs are tracked by Git history.",
+  "files": {
+    "docs/weeks/2026-11-06_assessment-s3/freeze_plan.md": "9c41ee8655a3fc5f7d136d8792ee1d99e801846bf865d010ad89dcae59f47326",
+    "reports/sustained_assessment/20261106/comparison.png": "75387df26fd460aa298c2c99e522debbf871f28ce28aeaeb736338137dc61e39",
+    "reports/sustained_assessment/20261106/complete.json": "5bbeed40527e4dd72240481587e8e847487b6c19825813aadf56b66c781c2832",
+    "reports/sustained_assessment/20261106/duration_breakdown.csv": "78e4bdc78713bcef3f5209e58e1de7c7078c2f2a153901c450e0825c53a476b2",
+    "reports/sustained_assessment/20261106/metrics.csv": "da21a9c489e4881965f9e915fae23b3b7ef2647bd19441a22ab6af30b4ac5558",
+    "reports/sustained_assessment/20261106/protocol.json": "d3dc3e13f07419c9dfb724f7d8a08116c79059f88f89638048e4e7cdab7630a6",
+    "reports/sustained_assessment/20261106/README.md": "1664dfc264d3020176b8b4fb52a429808d19749e4d57e33920ae0d8bef3d257a",
+    "reports/sustained_assessment/20261106/review_answers_blank.csv": "e5e7c7bd56f4c8d3a74ca016df50627deba1f382fc815cc745bb7c121c0fb4e1",
+    "reports/sustained_assessment/20261106/review_manifest.csv": "5cc40b1504481249e429a7223c230a01de84cc4a2ce75706ae76429695dec5e9",
+    "reports/sustained_assessment/20261106/screens.json": "e63d8442ad255e258f786781950a262b7c2b258b8445a3263e1c0d18c969e6ba",
+    "reports/sustained_assessment/20261106/short_event_diagnosis.csv": "7244f5aaf40ba9eeea68146eec833f0099c89c2f32bb2cc3c5f7d31940d274ed",
+    "reports/sustained_assessment/20261106/summary.csv": "ee11407634ce12737f597e9c90586dd53439f813b0f737ad1dd1af86eb34548a",
+    "reports/sustained_assessment/20261106/validation.json": "95d1a12f652dafdd7cbb8659fdd6d5b0cc053587322c23ede9efeaec163d2ee1",
+    "reports/sustained_assessment/20261106/verification.json": "2a5bad5641ecc0fd5cf46ee9b527a4d2a9f132d3e60e8de5ffc9ec5be0c0b01b",
+    "scripts/summarize_sustained_assessment.py": "c76df26b706385e00260e0eb48d5983186abb01a8f66c63f1ccce2f8159fd998",
+    "scripts/sustained_assessment.py": "77ba51c5ef2c33cb39af9c1532ab3829bc4f579f6b56f240d440f066586118ad",
+    "tests/test_sustained_assessment.py": "8a48624f5defd8782853a4b0d3a9245155f298dc80529522652207d209ed72b1"
+  }
+}

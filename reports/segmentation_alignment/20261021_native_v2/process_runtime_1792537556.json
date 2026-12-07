@@ -1,0 +1,20 @@
+[
+  {
+    "pid": 6512,
+    "exit_code": 0,
+    "wall_seconds": 59.04392051696777,
+    "cpu_kernel_seconds": 10.328125,
+    "cpu_user_seconds": 57.96875,
+    "sampled_lifetime_peak_working_set_bytes": 648626176,
+    "peak_note": "largest OS lifetime peak sampled before exit; lower bound if final spike after last sample"
+  },
+  {
+    "pid": 53292,
+    "exit_code": 0,
+    "wall_seconds": 59.083316802978516,
+    "cpu_kernel_seconds": 0.0,
+    "cpu_user_seconds": 0.0,
+    "sampled_lifetime_peak_working_set_bytes": 5107712,
+    "peak_note": "largest OS lifetime peak sampled before exit; lower bound if final spike after last sample"
+  }
+]

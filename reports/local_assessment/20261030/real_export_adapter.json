@@ -1,0 +1,5 @@
+{
+  "adapter_sha256": "ee530777489f76cd996f25a8a847d6a2934ea83faddfe40d80e81e3ae7e7c615",
+  "purpose": "Convert NumPy scalar counters to JSON primitives only; frozen source hashes still verified",
+  "frozen_protocol_sha256": "ee976495587aa476738cb91c8862809a61eef3767a200871cb3d7432ab084d58"
+}

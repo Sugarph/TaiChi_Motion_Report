@@ -1,0 +1,19 @@
+{
+  "sha256": {
+    "reports/assessment_freeze/20261107/environment.json": "948f2c2300afed0af9e8565bbdbcad88e4becf794a060d0de86f27bfd1585f23",
+    "reports/assessment_freeze/20261107/input_inventory.json": "0aa5c7d7da10e41a58da4ee44203000ea22a59286108d43fc74f426789369275",
+    "reports/assessment_freeze/20261107/presentation_numbers.csv": "ccb0778e034d2b186576178f0015c397d8bf499c21fa41efd261e16dd09b1d97",
+    "reports/assessment_freeze/20261107/README.md": "1c2bc2c3ab29e2f17a53e4d3f24db5b86d3051382f5c162f9022b3ebd8b12a53",
+    "reports/assessment_freeze/20261107/validation.json": "abc10ac80248d33f32a9112be3903be18773032dcc904697be628c1ad9a8f93a",
+    "reports/assessment_freeze/20261107/verification.json": "23d29ab7a7e24d673bf3f7e78d7b37a8436f8cdbf2826846a3912d95649c8f05",
+    "reports/assessment_freeze/20261107/weekly_summary.png": "535aa930b5a22114cf9627c138e01d8821b4376df8903a13c90e8ea6f40a2922",
+    "reports/assessment_freeze/20261107/weekly_summary.svg": "395dc7274895432f7ab6c29298a8329d8a119933492f836a09938bd9e614a62b",
+    "reports/assessment_freeze/20261107/worked_examples.json": "a23ed65b8caf2ea5c1a093fbe158acce57a37bf959668fd12d61e87efbfd13e8",
+    "scripts/verify_assessment_freeze.py": "af8c9fee6dc5ca45298c39be92a5a5f5e3f6d5d78b3527a85f9816a65640cba7",
+    "scripts/build_freeze_presentation_assets.py": "25af8df34ddfbe2cb5721364e2dc06ae7cc70172805dbf604c6cbd103d53cfa8",
+    "docs/weeks/2026-11-06_assessment-s3/assessment_method_v1.md": "93df4d25c0e81223ec56283523984a09cd25e097c261a5277cb1878b16e940b8",
+    "docs/weeks/2026-11-06_assessment-s3/freeze_readiness_2026-11-07.md": "56fac4f7a232d834b22fc70c150ef3102a3de44ba04a149d6ba422f00f1bbb77",
+    "docs/weeks/2026-11-06_assessment-s3/presentation_material_2026-11-11.md": "6cc7f3cc75b506cb5f35f168cb0b5da3af80567aa80fb4b885413529d1c1e371",
+    "docs/weeks/2026-11-06_assessment-s3/presentation_script_2026-11-11.txt": "2ad846bafa267f4ca7eebadba40ec260c2e619978e9d5474cf67f266fe9ced94"
+  }
+}

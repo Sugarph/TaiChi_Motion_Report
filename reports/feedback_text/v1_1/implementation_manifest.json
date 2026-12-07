@@ -1,0 +1,11 @@
+{
+  "path_root": "repository; execution sources for template 1.1.0",
+  "sha256": {
+    "scripts/export_feedback_text.py": "9076ae80c6ec72fec943b3518b209a4d39365dda2d6002037c470c75242e81d5",
+    "scripts/verify_feedback_text.py": "57cd07ea007f8d90eb9721b5f900e1117a8419265e8b8683a54841adc22f14da",
+    "src/taichi_motion/alignment/feedback_text.py": "4ec89ef78d3874bf0edda79c4ade457cc57bbd9d33f59dc18534094035ed441d",
+    "tests/test_feedback_text_export.py": "d1b238f66be6daa8323058121fc59941b1b94f7a44fce212bc7573ca36818073",
+    "tests/test_feedback_text.py": "8525b8a412fcd246ef2d9ae19dc7c4475ede68dfb88c2447becaa0b93a221c7b",
+    ".gitattributes": "e7c9f75baeba81950d62c71f847552e18b4ebd6faa36c4353cd81227811cfa49"
+  }
+}

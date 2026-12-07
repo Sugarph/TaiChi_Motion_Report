@@ -1,0 +1,13 @@
+{
+  "cases": 18,
+  "input_hashes": {
+    "experiments/03_pose_conditioning/runs/20260812T081953.293023Z-pose-conditioning/20240321_184704/conditioned_pose.parquet": "cece4768c4f27ec6691edb39fddcc576b81de12980d52bba68043ba69cff4c40",
+    "experiments/03_pose_conditioning/runs/20260812T081953.293023Z-pose-conditioning/20240321_185711/conditioned_pose.parquet": "6f75965c09de4cc01d4a7ff2577a4358dd0b737ec67473b7e58d69832434e275",
+    "outputs/w1/20261016/20231124_1334/conditioning/20231124_1334/conditioned_pose.parquet": "15fa5e8b0f52334fe01100a134a4b3181be912f4cba8233ea76bdf8e64393b2c",
+    "outputs/w1/20261016/20231124_1334/conditioning.json": "476d96fef11e358dbf16439c2a57cd7b9b4f7bf63dcb2c21823405409009a844",
+    "outputs/w1/20261016/20231124_1355/conditioning/20231124_1355/conditioned_pose.parquet": "1724cec85f57b8c572232e449a0ad1e7f854bae32fc844c5f5d7c128a6287e15",
+    "outputs/w1/20261016/20231124_1355/conditioning.json": "5f41ab3a9101fbc27b150e733819ac65f44bbea15b746299cce80d599753903a"
+  },
+  "unchanged": true,
+  "script_sha256": "bcfd92e816c28f0054bb9fb47c73256fb0844b437ac84cd6b339505d16640dc0"
+}

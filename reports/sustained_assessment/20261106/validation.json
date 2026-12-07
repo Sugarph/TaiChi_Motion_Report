@@ -1,0 +1,21 @@
+{
+  "base_revision": "46d9a57",
+  "full_suite": {
+    "passed": 1437,
+    "skipped": 1,
+    "warnings": 63,
+    "seconds": 362.99,
+    "log": "outputs/sustained_assessment_tests.log",
+    "sha256": "4fab81b706c10708b89d21bc9879861e1938d1515f6faf63fa6900ba03efd64d"
+  },
+  "focused_after_review_context_fix": {
+    "passed": 8
+  },
+  "source_hashes_verified": 48,
+  "bulk_hashes_verified": 72,
+  "metric_rows": 1200,
+  "review_media_present": true,
+  "local_doc_links_valid": true,
+  "review": "Independent scientific/code review: no important findings. Review preparation helper verified separately by focused regression test.",
+  "note": "Existing frozen result files remain unchanged; living cycle documents are updated. Earlier artifact manifest document hashes refer to their original Git revision."
+}

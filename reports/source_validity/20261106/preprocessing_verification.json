@@ -1,0 +1,9 @@
+{
+  "cuts": 12,
+  "actual_production_functions": true,
+  "clean_values_identical": true,
+  "saved_conditioned_replay_verified": true,
+  "source_files_unchanged": true,
+  "script_sha256": "36bbcf693d01e7dd9d557ea5940be82e5514aa914d9ea7ac8c911427d4272d20",
+  "note": "Bounded preprocessing locality, not recovered missing motion or global alignment correctness"
+}

@@ -1,0 +1,340 @@
+{
+  "stage_sources": {
+    "development": [
+      [
+        "20231124_1334",
+        0.25
+      ],
+      [
+        "20231124_1334",
+        0.65
+      ]
+    ],
+    "reserved": [
+      [
+        "20231124_1355",
+        0.4
+      ],
+      [
+        "20231124_1340",
+        0.4
+      ],
+      [
+        "20231124_1346",
+        0.4
+      ]
+    ]
+  },
+  "candidates": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "primary": 2.0,
+  "minimum_episode": 0.6,
+  "iou_threshold": 0.3,
+  "ramps": 0.2,
+  "hz": 5,
+  "gates": {
+    "event_recall": 0.8,
+    "true_duration_recovery": 0.5,
+    "target_false_duration_rate": 0.02,
+    "negative_false_duration_rate": 0.005,
+    "outlier_target_events": 0
+  },
+  "note": "Engineering budgets; pose windows previously examined, not participant holdout; selection from known-map controls only",
+  "specs": {
+    "development": [
+      {
+        "id": "elbow_2_negative",
+        "family": "elbow",
+        "duration": 2.0,
+        "amount": -20.0
+      },
+      {
+        "id": "elbow_2_positive",
+        "family": "elbow",
+        "duration": 2.0,
+        "amount": 20.0
+      },
+      {
+        "id": "elbow_4_negative",
+        "family": "elbow",
+        "duration": 4.0,
+        "amount": -20.0
+      },
+      {
+        "id": "elbow_4_positive",
+        "family": "elbow",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "elbow_6_negative",
+        "family": "elbow",
+        "duration": 6.0,
+        "amount": -20.0
+      },
+      {
+        "id": "elbow_6_positive",
+        "family": "elbow",
+        "duration": 6.0,
+        "amount": 20.0
+      },
+      {
+        "id": "wrist_y_2_negative",
+        "family": "wrist_y",
+        "duration": 2.0,
+        "amount": -0.2
+      },
+      {
+        "id": "wrist_y_2_positive",
+        "family": "wrist_y",
+        "duration": 2.0,
+        "amount": 0.2
+      },
+      {
+        "id": "wrist_y_4_negative",
+        "family": "wrist_y",
+        "duration": 4.0,
+        "amount": -0.2
+      },
+      {
+        "id": "wrist_y_4_positive",
+        "family": "wrist_y",
+        "duration": 4.0,
+        "amount": 0.2
+      },
+      {
+        "id": "wrist_y_6_negative",
+        "family": "wrist_y",
+        "duration": 6.0,
+        "amount": -0.2
+      },
+      {
+        "id": "wrist_y_6_positive",
+        "family": "wrist_y",
+        "duration": 6.0,
+        "amount": 0.2
+      },
+      {
+        "id": "opposing_elbow",
+        "family": "opposing_elbow",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "missing_before",
+        "family": "missing_before",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "missing_during",
+        "family": "missing_during",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "missing_after",
+        "family": "missing_after",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "boundary_elbow",
+        "family": "boundary_elbow",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "backward_join",
+        "family": "backward_join",
+        "duration": 4.0,
+        "amount": 20.0
+      },
+      {
+        "id": "identity",
+        "family": "identity",
+        "duration": 0.0,
+        "amount": 0.0
+      },
+      {
+        "id": "timing_only",
+        "family": "timing_only",
+        "duration": 0.0,
+        "amount": 0.0
+      },
+      {
+        "id": "wrong_map",
+        "family": "wrong_map",
+        "duration": 0.0,
+        "amount": 0.0
+      },
+      {
+        "id": "outlier_0.2",
+        "family": "outlier",
+        "duration": 0.2,
+        "amount": 0.5
+      },
+      {
+        "id": "outlier_0.5",
+        "family": "outlier",
+        "duration": 0.5,
+        "amount": 0.5
+      }
+    ],
+    "reserved": [
+      {
+        "id": "elbow_2_negative",
+        "family": "elbow",
+        "duration": 2.0,
+        "amount": -15.0
+      },
+      {
+        "id": "elbow_2_positive",
+        "family": "elbow",
+        "duration": 2.0,
+        "amount": 15.0
+      },
+      {
+        "id": "elbow_4_negative",
+        "family": "elbow",
+        "duration": 4.0,
+        "amount": -15.0
+      },
+      {
+        "id": "elbow_4_positive",
+        "family": "elbow",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "elbow_6_negative",
+        "family": "elbow",
+        "duration": 6.0,
+        "amount": -15.0
+      },
+      {
+        "id": "elbow_6_positive",
+        "family": "elbow",
+        "duration": 6.0,
+        "amount": 15.0
+      },
+      {
+        "id": "wrist_y_2_negative",
+        "family": "wrist_y",
+        "duration": 2.0,
+        "amount": -0.15
+      },
+      {
+        "id": "wrist_y_2_positive",
+        "family": "wrist_y",
+        "duration": 2.0,
+        "amount": 0.15
+      },
+      {
+        "id": "wrist_y_4_negative",
+        "family": "wrist_y",
+        "duration": 4.0,
+        "amount": -0.15
+      },
+      {
+        "id": "wrist_y_4_positive",
+        "family": "wrist_y",
+        "duration": 4.0,
+        "amount": 0.15
+      },
+      {
+        "id": "wrist_y_6_negative",
+        "family": "wrist_y",
+        "duration": 6.0,
+        "amount": -0.15
+      },
+      {
+        "id": "wrist_y_6_positive",
+        "family": "wrist_y",
+        "duration": 6.0,
+        "amount": 0.15
+      },
+      {
+        "id": "opposing_elbow",
+        "family": "opposing_elbow",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "missing_before",
+        "family": "missing_before",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "missing_during",
+        "family": "missing_during",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "missing_after",
+        "family": "missing_after",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "boundary_elbow",
+        "family": "boundary_elbow",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "backward_join",
+        "family": "backward_join",
+        "duration": 4.0,
+        "amount": 15.0
+      },
+      {
+        "id": "identity",
+        "family": "identity",
+        "duration": 0.0,
+        "amount": 0.0
+      },
+      {
+        "id": "timing_only",
+        "family": "timing_only",
+        "duration": 0.0,
+        "amount": 0.0
+      },
+      {
+        "id": "wrong_map",
+        "family": "wrong_map",
+        "duration": 0.0,
+        "amount": 0.0
+      },
+      {
+        "id": "outlier_0.2",
+        "family": "outlier",
+        "duration": 0.2,
+        "amount": 0.5
+      },
+      {
+        "id": "outlier_0.5",
+        "family": "outlier",
+        "duration": 0.5,
+        "amount": 0.5
+      }
+    ]
+  },
+  "source_hashes": {
+    "scripts/local_assessment_experiment.py": "50680366b1eada1efbf2ddb36159dd46966581c4498e6b7457f9290b38b8b0a9",
+    "scripts/local_assessment_controls.py": "efd90715bd969a1feddd6ea52e35f78c5607d4c7acd73c68c82ae29097d20b42",
+    "src/taichi_motion/alignment/local_feedback.py": "59017838658d273d46c6cc227cf8ca2c36f8c20ba6e7a8a53f12cce1f0338521",
+    "outputs/w1/20261016/20231124_1334/conditioning/20231124_1334/conditioned_pose.parquet": "15fa5e8b0f52334fe01100a134a4b3181be912f4cba8233ea76bdf8e64393b2c",
+    "outputs/w1/20261016/20231124_1355/conditioning/20231124_1355/conditioned_pose.parquet": "1724cec85f57b8c572232e449a0ad1e7f854bae32fc844c5f5d7c128a6287e15",
+    "outputs/segmentation_alignment/P02/20231124_1340/conditioning/20231124_1340/conditioned_pose.parquet": "c794e1fd91712d4f021ab40c8d013d0960d4a65e9731c131de9ed0b83c148468",
+    "outputs/segmentation_alignment/P02/20231124_1346/conditioning/20231124_1346/conditioned_pose.parquet": "0a2719cf059151cfe7d7a53724ac57308e0ae123e15efa6223d9d63e88abe055",
+    "src/taichi_motion/alignment/reference_feedback.py": "b6b3c1454ecc0ea423d01e9d912d0b7980ed70b7a0d948bc288e1905bfe137e2",
+    "src/taichi_motion/alignment/reference_feedback_study.py": "3b7d024bec020d7031c173a785f941c5fc0a0eb59a7be651b3064a76cfcdb35a",
+    "src/taichi_motion/alignment/segment_motion.py": "677e72d5da0f2dcf62fb435b3fab38c30acb28dde92f1c813876590e74e47862"
+  }
+}

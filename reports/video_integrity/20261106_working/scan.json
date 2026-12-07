@@ -1,0 +1,63 @@
+{
+  "videos": [
+    {
+      "recording": "20231124_1334",
+      "source": "data/external/professor_share_20261016/20231124_1334/original_20231124_1334.mp4",
+      "sha256": "62d069db9ba7c7c45b3e930bbf9dd66c6ca2989b4f98b5a99634d4ba7d950856",
+      "fps": 20.0,
+      "frames": 4255,
+      "decoded": 4255,
+      "duration": 212.75,
+      "pts_min_step": 0.04999999999998295,
+      "pts_max_step": 0.05000000000001137,
+      "irregular_pts": 0,
+      "exact_roi_repeats": 0,
+      "candidates": 7
+    },
+    {
+      "recording": "20231124_1355",
+      "source": "data/external/professor_share_20261016/20231124_1355/original_20231124_1355.mp4",
+      "sha256": "ffea0aceb9abb4d4dc88e1213e18761cbd5a7795015f4be1efefa5815eb99a6f",
+      "fps": 20.0,
+      "frames": 4352,
+      "decoded": 4352,
+      "duration": 217.6,
+      "pts_min_step": 0.04999999999998295,
+      "pts_max_step": 0.05000000000001137,
+      "irregular_pts": 0,
+      "exact_roi_repeats": 0,
+      "candidates": 4
+    },
+    {
+      "recording": "20231124_1340",
+      "source": "data/external/professor_share_20261016/20231124_1340/original_20231124_1340.mp4",
+      "sha256": "6312ce67ddcab0da8dea3151f305cd1d11eb78df9ed4ccb7c5bddfa521db2231",
+      "fps": 20.0,
+      "frames": 4801,
+      "decoded": 4801,
+      "duration": 240.05,
+      "pts_min_step": 0.04999999999998295,
+      "pts_max_step": 0.05000000000001137,
+      "irregular_pts": 0,
+      "exact_roi_repeats": 0,
+      "candidates": 6
+    },
+    {
+      "recording": "20231124_1346",
+      "source": "data/external/professor_share_20261016/20231124_1346/original_20231124_1346.mp4",
+      "sha256": "bbfd580ad20f2046c5c72936fccc71d8ad2dfcb3e279b91734213910ec8f8b0a",
+      "fps": 20.0,
+      "frames": 4625,
+      "decoded": 4625,
+      "duration": 231.25,
+      "pts_min_step": 0.04999999999998295,
+      "pts_max_step": 0.05000000000001137,
+      "irregular_pts": 0,
+      "exact_roi_repeats": 0,
+      "candidates": 1
+    }
+  ],
+  "script_sha256": "1b64cfe00779de4259e790960bc7326409e9bef67004a74fcc0996a7e30edd30",
+  "plan_sha256": "7fd43ca0dd9079055955c922967c978051248c2a194ac5fa3d769340ac6c51f2",
+  "note": "Candidate screening, not exhaustive discontinuity detection or independent expert labels"
+}

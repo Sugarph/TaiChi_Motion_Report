@@ -1,0 +1,15 @@
+{
+  "pytest": {
+    "passed": 1449,
+    "skipped": 1,
+    "warnings": 63,
+    "seconds": 373.5
+  },
+  "browser_check": "passed: all8 media, persistence, exports, source/uncertain warnings, empty output, absent validity, mobile layout",
+  "independent_review": "No important findings; original episode fields and380 duration balances verified; stale status wording corrected",
+  "document_links": 37,
+  "primary_window_seconds": 2,
+  "retained_episodes": 115,
+  "retained_component_seconds": 164,
+  "method_frozen": false
+}

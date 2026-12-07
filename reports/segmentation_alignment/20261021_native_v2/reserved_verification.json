@@ -1,0 +1,11 @@
+{
+  "cases": 1,
+  "input_hashes": {
+    "outputs/segmentation_alignment/P02/20231124_1340/conditioning/20231124_1340/conditioned_pose.parquet": "c794e1fd91712d4f021ab40c8d013d0960d4a65e9731c131de9ed0b83c148468",
+    "outputs/segmentation_alignment/P02/20231124_1340/conditioning.json": "4d718fd95120e35cd6d8bcf83a48e3527622d8c1b21f72882e5e4755e3fc7f2c",
+    "outputs/segmentation_alignment/P02/20231124_1346/conditioning/20231124_1346/conditioned_pose.parquet": "0a2719cf059151cfe7d7a53724ac57308e0ae123e15efa6223d9d63e88abe055",
+    "outputs/segmentation_alignment/P02/20231124_1346/conditioning.json": "8a2aa908d2a4eed2ec30a8b2426dbf0b9bbc64bcea3dc83e3607c99d52c4577a"
+  },
+  "unchanged": true,
+  "script_sha256": "bcfd92e816c28f0054bb9fb47c73256fb0844b437ac84cd6b339505d16640dc0"
+}

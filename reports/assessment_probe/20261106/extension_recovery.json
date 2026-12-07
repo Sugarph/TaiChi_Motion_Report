@@ -1,0 +1,7 @@
+{
+  "replayed_cases": 24,
+  "preserved_files": 96,
+  "adapter_sha256": "7712ae7407895aa99ab4a68795ecc49d0fa4876aff0d71b7ae461ebdf15502a7",
+  "reason": "Windows OSError 22 reopening partial CSV; scoring unchanged",
+  "rule": "saved-map reports must replay exactly; old packets and original partial export preserved"
+}

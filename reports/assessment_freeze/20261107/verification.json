@@ -1,0 +1,54 @@
+{
+  "base_revision": "7b163a245a4628310a0ea117c13398f5f894e035",
+  "verifier_sha256": "af8c9fee6dc5ca45298c39be92a5a5f5e3f6d5d78b3527a85f9816a65640cba7",
+  "recomputed_reports": [
+    {
+      "case_id": "P01_20231124_1334_to_20231124_1355",
+      "component_reports": 88,
+      "centers": 4288,
+      "original_episodes": 25,
+      "exact_report_equality": true
+    },
+    {
+      "case_id": "P01_20231124_1355_to_20231124_1334",
+      "component_reports": 88,
+      "centers": 4324,
+      "original_episodes": 33,
+      "exact_report_equality": true
+    },
+    {
+      "case_id": "P02_20231124_1340_to_20231124_1346",
+      "component_reports": 104,
+      "centers": 4824,
+      "original_episodes": 33,
+      "exact_report_equality": true
+    },
+    {
+      "case_id": "P02_20231124_1346_to_20231124_1340",
+      "component_reports": 100,
+      "centers": 4644,
+      "original_episodes": 27,
+      "exact_report_equality": true
+    }
+  ],
+  "byte_identical_replay_files": [
+    "native_dependency.csv",
+    "native_input_summary.csv",
+    "center_validity.csv",
+    "component_impact.csv",
+    "retained_episodes.csv",
+    "summary.csv",
+    "complete.json",
+    "preprocessing_replay.csv",
+    "preprocessing_verification.json"
+  ],
+  "protocol_source_hashes": 53,
+  "protected_maps_reports": 8,
+  "qualified_export_exact": true,
+  "page_projection_exact": true,
+  "original_episodes": 118,
+  "retained_episodes": 115,
+  "retained_seconds": 163.9999999999999,
+  "method_frozen": false,
+  "scope": "Reproduction from conditioned poses and fixed maps; no video extraction, retraining, global rematching or real accuracy measurement"
+}

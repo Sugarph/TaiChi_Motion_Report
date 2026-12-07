@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-16",
+  "base_commit": "5b09f8e2832eb9765b18dfc5b9220da1f1e534e1",
+  "review_pr": 5,
+  "review_head": "b09ecea83fbcbe1bcf5a99380d1e28220af13710",
+  "review_scope": "Internal collaborator review of R06/R05/R07/R03; AI-authored suggestions separately labelled in original review",
+  "focused_tests": {
+    "command": ".venv/Scripts/python.exe -m pytest tests/test_feedback_text.py tests/test_feedback_text_export.py -q --basetemp C:/Temp/tc-feedback-revision-final --junitxml outputs/feedback_text/20261116_closeout/focused.xml",
+    "passed": 45,
+    "seconds": 5.83,
+    "red_result": "3 failed, 2 passed: revision state transition, text reading key, and missing segment-scope audit reproduced before correction",
+    "junit_sha256": "e2d2384dc1c2dc9007e6bfeab22363d2f30426b7357609dbc64946c8bd92ba67"
+  },
+  "full_suite": "Not repeated for wording-only revision; previous v1 suite 1583 passed, 1 skipped is historical evidence",
+  "webpage": "Historical template 1.0.0 preserved; not part of this document-based revision",
+  "post_revision_reader_testing": false,
+  "scientific_experiment_run": false,
+  "final_freeze_accepted": false
+}

@@ -1,0 +1,20 @@
+{
+  "full_suite": {
+    "passed": 1422,
+    "skipped": 1,
+    "seconds": 371.68,
+    "log_sha256": "c6aa27e55e864ab330def61e0c96af876948156fce22a6c3aad9dc45894a4c2c",
+    "note": "Short Windows basetemp; later exporter tests included in affected suite"
+  },
+  "affected_suite": {
+    "passed": 77
+  },
+  "b_review_checks": 13,
+  "control_bulk_files_verified": 506,
+  "real_bulk_files_verified": 4,
+  "frozen_source_files_verified": 43,
+  "local_links_verified": 57,
+  "original_v3_A0_A1_modified": false,
+  "independent_review": "Code, evidence, corrected denominators and final claims reviewed; no outstanding blocker",
+  "scope": "Bounded research complete; reserved recall gate failed; no production promotion"
+}

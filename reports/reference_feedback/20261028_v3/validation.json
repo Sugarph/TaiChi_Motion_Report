@@ -1,0 +1,18 @@
+{
+  "full_suite": {
+    "passed": 1376,
+    "skipped": 1,
+    "seconds": 319.56,
+    "temporary_path": "D:/tc-full-20261028"
+  },
+  "focused_tests": {
+    "passed": 22,
+    "note": "includes subsequent periodic ambiguity fixture not collected by full suite"
+  },
+  "logs": {
+    "outputs/reference_feedback_final_full_tests.log": "cbff6587b1fabe702c54cdafdbe4ae6fa93ff070aa19f6867e5db8a98f83a7f8",
+    "outputs/reference_feedback_short_path_tests.log": "b9e80d317b63a0217de684fea268f0ced20dadc46b7cb62b248245940691c54c",
+    "outputs/reference_feedback_audit_v3.log": "623b4e3e8d40e8e05736212c78fbd68708fd33278eb94996c6b82accc1f228c2"
+  },
+  "production_defaults_changed": false
+}

@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taichi-motion"
+version = "0.1.0"
+description = "Read-only sensor-bag inspection workspace"
+requires-python = ">=3.11,<3.12"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.optional-dependencies]
+ros = ["rosbags>=0.10,<1"]
+realsense = ["pyrealsense2>=2.55,<3"]
+preview = [
+    "numpy>=1.24,<3",
+    "Pillow>=10,<12",
+    "imageio>=2.31,<3",
+    "imageio-ffmpeg>=0.4,<1",
+    "matplotlib>=3.7,<4",
+]
+pose = [
+    "mediapipe>=0.10,<2",
+    "pyarrow>=17,<23",
+]
+analysis = [
+    "numpy>=1.24,<3",
+    "matplotlib>=3.7,<4",
+    "pyarrow>=17,<23",
+]
+# Experiment 7 only.  The measurement pipeline never imports torch, so the
+# whole stack stays installable without it.
+tcc = [
+    "torch>=2.4,<3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<9",
+    "pytest-cov>=5,<7",
+    "ruff>=0.5,<1",
+]
+
+[project.scripts]
+inspect-bag = "taichi_motion.cli:inspect_bag"
+generate-preview = "taichi_motion.cli:generate_preview"
+catalog-recordings = "taichi_motion.experiment_cli:catalog_recordings_cli"
+sample-recordings = "taichi_motion.experiment_cli:sample_recordings_cli"
+pose-feasibility = "taichi_motion.experiment_cli:pose_feasibility_cli"
+pose-burst-audit = "taichi_motion.experiment_cli:pose_burst_audit_cli"
+pose-extraction-decision = "taichi_motion.experiment_cli:pose_extraction_decision_cli"
+extract-pose = "taichi_motion.experiment_cli:extract_pose_cli"
+condition-pose = "taichi_motion.experiment_cli:condition_pose_cli"
+analyze-motion-representation = "taichi_motion.experiment_cli:analyze_motion_representation_cli"
+analyze-motion-features = "taichi_motion.analysis.motion_features_experiment:motion_features_cli"
+analyze-self-similarity = "taichi_motion.analysis.self_similarity_experiment:self_similarity_cli"
+analyze-reference-scope = "taichi_motion.alignment.reference_scope_experiment:reference_scope_cli"
+analyze-alignment-baseline = "taichi_motion.alignment.baseline_experiment:alignment_baseline_cli"
+analyze-tcc-feasibility = "taichi_motion.alignment.tcc_experiment:tcc_experiment_cli"
+analyze-aligned-deviation = "taichi_motion.alignment.deviation_experiment:deviation_cli"
+analyze-segmentation = "taichi_motion.segmentation.experiment:segmentation_cli"
+analyze-segmentation-conditioned-tcc = "taichi_motion.alignment.segmented_tcc_experiment:segmented_tcc_cli"
+extract-landmark-depth = "taichi_motion.depth.extraction:landmark_depth_cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

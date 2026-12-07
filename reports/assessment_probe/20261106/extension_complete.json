@@ -1,0 +1,627 @@
+{
+  "cases": 69,
+  "rows": 1152,
+  "bulk": [
+    {
+      "case_id": "extension_20231124_1355_0.75_elbow_1_negative",
+      "files": {
+        "control.json": "114d51b463e183473bc1d402947b200bde070b9994119d71b59b072224ce6913",
+        "diagnostics.json": "81ceaf397709514d2aa8b51d132ab67eff6ff44508183b68d41af24317ba323e",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "5be490ee1ac1b6803b16a558f1b35191ac39ff97e196ac7cc57920f6c5503fa9"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_elbow_1_positive",
+      "files": {
+        "control.json": "ca6c3abbefea7b913626dd8d8199c78ae7c63587bd36793cfe52e561ecb979f6",
+        "diagnostics.json": "a2999c8e2308a45576d136caffaf7bbea7b113b588f0ed5ffad91e5c4dca3278",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "3c1641dcf0f5696560774b77c174f22b62a661dca8694446f57ee4cba75d0f99"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_elbow_3_negative",
+      "files": {
+        "control.json": "1aa355d704fd89e25ac0ab993f5b124bd1215ab819b979f6b304e741c5dd6a72",
+        "diagnostics.json": "dc053bdadf77f1f0c4e68fb99968db2bc885d5ff73fa392fc40b0a874f57a274",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "f7129a7bcafb7e58c3f57f6e201a6953989d8cabebece94b21b46ae80b19e11a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_elbow_3_positive",
+      "files": {
+        "control.json": "4eeea3679bf18d73e64ded69b1703278c43250475be89b1db16022df34295a1c",
+        "diagnostics.json": "2e9a0bca58cc24d390d9e51e5ea25af52f4c3606cdfe2db7b60184515a1ee3dc",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "102c627035b3b68c281abf736eda1ac303566dc4bdda5b06b0fc83dc968967f9"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_elbow_5_negative",
+      "files": {
+        "control.json": "dbabd6a6d6eb4781e6926cfa3403d6abebe8ff4b4af5934df13cc82b24e3ff16",
+        "diagnostics.json": "a826389a55e5a4f28e2843250aeafd0373c9743fb75cc34646fef43bdb392ffe",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "67fb70b53e848cf6eb10d8c52ec01b0fcd4d5bce81c33c0067d1e4510781c407"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_elbow_5_positive",
+      "files": {
+        "control.json": "cea319ebbdfab0cf0912a9a526b53e294d4235a668b54cbf6c2532de114d9f5b",
+        "diagnostics.json": "541b887b5899da5a54808f91e9966d96da3e3a9ab4560a3706969f8d92c0aba8",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "283181b4a4dfa34074bf5865b4a1bb8213285bea6363e9730aa92d07341dcde4"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrist_y_1_negative",
+      "files": {
+        "control.json": "13a16a3b98d53aeef501477918eb97de495eeeb91d4f23169ff09f267ae7ecc1",
+        "diagnostics.json": "5f5a62cbf407705bd3c91445afc75dbf845dd8d8fb5b185cb93fd223381cca73",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "0a0923f1277f50ce4b317cbc8aaf5d7a2f9ba4a69a9ac317d9cd7257f4617849"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrist_y_1_positive",
+      "files": {
+        "control.json": "688e7c6ced2d6cd98367783377446c185dd0de6e1b12c972c680ce5334bf40b9",
+        "diagnostics.json": "17cf59dcee8619db93c2eb307a029090cf183196adcf4675ee854730bfbf8fca",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "f2b1ef9042c5fe355ef1867174079cbd7be57f5df8a839ba1f1689561bf7cbc0"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrist_y_3_negative",
+      "files": {
+        "control.json": "27d78809f23a17a281a552359dc9c4bd89d8c0f1f457fbbc174d7071b33887fc",
+        "diagnostics.json": "47a8062b4d964e5413889c10427ca83151d5117411bcc76c32bb5e7b58c6327c",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "e240facb52d300c8cf1445984b1b698b9c393e230c192642ae859106db34c1cf"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrist_y_3_positive",
+      "files": {
+        "control.json": "03888d40793f6b1f4ddb524516bdbd9608d299525f37c124d7af2e17896952a7",
+        "diagnostics.json": "0a11170de8de2761c6e06354a4170de24e61c6e5e03c5086611973cea6eef977",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "9df440d9124510109bf4839d3de82fab9ad1379e59e28e91566b50fcbb100cbf"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrist_y_5_negative",
+      "files": {
+        "control.json": "90927581b373ba3a64ced555eafc2ec2a02f18dbaad8b7ffeb1809105e6f019d",
+        "diagnostics.json": "5a5d0fa9763b175120732d06684ec0d0869074d75ac2435a9f5406718ca067ee",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "b73aa0686d9bd8d9342d9c96c7699ed3ecf7dead89b95970e42d3211f07f83f9"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrist_y_5_positive",
+      "files": {
+        "control.json": "95b279d610f447b124051362497f6687fc2dfbdb7c8b5201afc8db69c5ada106",
+        "diagnostics.json": "c73d912132cfc925a7c53b8a2b30561649cae142cb83a83f79deadb66319c99a",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "34f730279637b3de7ce8c9581282385a307cab9275c35dfc4f52179e40ac8c7a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_opposing_elbow",
+      "files": {
+        "control.json": "44a52a3a934b2a8690da7694a0c84109f29a25afa286b140f132ad0fee0ac2e0",
+        "diagnostics.json": "e697613bfb8b872cd040f8502a0493550181b9a9bbe5448c1fa819fc1930fc25",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "4526177f5d187e6940de6be380be0c937c441d5d3fe07cbc0bcd4150a3e61c67"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_missing_before",
+      "files": {
+        "control.json": "c7339f3c83ca6956e12ba82214e196a5be736fd67dcbb7fac3578175370529a6",
+        "diagnostics.json": "5c58b7704d2669d24f203e4103fbf7521ef2cc36be80e13e39632df588961045",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "924118f97c12c7c709d4ca6dc23553f8c0ba83acac648fc6b0a2936081b4ca7a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_missing_during",
+      "files": {
+        "control.json": "e2d275a34a5df7ebbb3c788731afbbc60654afc95bc15aa88cbcb5c5f1e110f7",
+        "diagnostics.json": "d463a9f43ed275ae64b67a26fb22ecb1f8689490810b6869d25eb5269509cb37",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "5201fe4d5dc0f58e097aedaa33c8a12ff5912f3a8f36a86e0383588c8fe6d57e"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_missing_after",
+      "files": {
+        "control.json": "237bea75de68e6f57c3d4d838b181d5e9a5bf7cca498d8ab3fe9efba5ec525aa",
+        "diagnostics.json": "aec3fe95ac792bf8168920014c0dee728f714313e49cdff6c1e8a77b204e94cf",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "f443878732fb38479ffc9454aeb810cc97a6bb4f51cf521bb14fbe8c4c786dd4"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_boundary_elbow",
+      "files": {
+        "control.json": "a6d0db6f0fabfa51f11801d15201541e4fc2e1e3ebf5fc1e994e9c850e91cfe6",
+        "diagnostics.json": "a7621e3fd65aefeda94eeba073b7b6158769bc054ec8f59e8f89f4905990151e",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "c9b6ae764a6799a57467e52153babf00aa61f4b22fea2fd75fdac20e5959b060"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_backward_join",
+      "files": {
+        "control.json": "2e36cb2ff404557a020a5d1b2dfb0919b11461236aa6d7aebdebba1ede0ec4a3",
+        "diagnostics.json": "ef12a967b71d2602fab5b1850e27e90b2b11b0e6fa9abd12d3d322138c503fb3",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "a5e1ee4e5d638a5487a78a749cf6ad868717936f8c88c40129402b5d5195eb9c"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_identity",
+      "files": {
+        "control.json": "7a7becf95db446727ffca60c4860729a4635ff0c44340d93a487a09576447c8d",
+        "diagnostics.json": "c0b8e229d3a33fd89d0a1d7843169b08ebfc89ba4cae602715c48dbbb4d595d4",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "374b4be4a424058fce7181149ed3f72789812b878f3586eedc5557ef10aef666"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_timing_only",
+      "files": {
+        "control.json": "93f7ab3125217ae1eab97dd93797f286215463c96ef1528e729f6c6d19470c15",
+        "diagnostics.json": "b3c5e80a05e6537793fddf0af6afadc380731cbfc3bd53db2f58e23ce931468c",
+        "maps.npz": "9a98bbb5f1c87ee60ed46b076a6411f4fdaf1f5584232ddaafae152e5e5a4a7a",
+        "reports.json": "bf217d224c77c33f2a68f81216364b528d7884a80fb5f9656064f5cdaec422b8"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_wrong_map",
+      "files": {
+        "control.json": "bcc37fbab144c3c748804ed34dbff7723a6835f6cc10eb4bea3e3eda4cdcc0a5",
+        "diagnostics.json": "7bc8ee0a00cb20cd85107d5fbfdd537d9aa58af2ca8c5cab11b22ffce52a3f07",
+        "maps.npz": "e9e8b1372300ebc0401504e228b503482a6bae2fd925c4f6a30c4e8ac1b32cb9",
+        "reports.json": "08c3eb53565ad9faa0f3521811c9420cac91571fe0d07f30b4fbce17ecd19515"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_outlier_0.2",
+      "files": {
+        "control.json": "1525f36d190aeb37cf3bffe3fec3f31568d18157fb3c101284b8477a645ebe55",
+        "diagnostics.json": "a61c35d948bc3752b0a30025395c342bda7880a8ec61e58f0fd1daa1931a8a77",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "a9471e7f2f6921fef8d37a4bc17cb2563d1cfe7058c439ff42e169033ebb2705"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1355_0.75_outlier_0.5",
+      "files": {
+        "control.json": "d13c9580b757771cec2fb80a1190bcc91f3f53a2e8e997695b2c25f83ec5d213",
+        "diagnostics.json": "824289bc70be11d5007071dc576b13748538ba63363f18a021c8129f73afa56a",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "e0d12f4cfce2e80c71785304f93965549e0904787b915f392ce15e0ea4e1b127"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_elbow_1_negative",
+      "files": {
+        "control.json": "4f4da12a61c1023abf8dfdfc397dc0ab80c22412c97e563f9b4a13a71c42b221",
+        "diagnostics.json": "e2093dff61bb2714c54f08d474ea2669adb4f5714115f35b629efb88c9e2d4b7",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "888b0d7d96110248235e8eb662ca5d87f707e9faf64e4a6d451960fc5f64e662"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_elbow_1_positive",
+      "files": {
+        "control.json": "7f68689110120a24a3d90b3436ce4cafb70bd20695c2432c75d059337d4b3700",
+        "diagnostics.json": "ca0def64672439a6a26b2121e1e5a48d1b64ff4874261d7fc44664ce40914582",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "0306db0464e521a7116864dbab9f9e2f8160a83ed7d87ea4e08dd2d8083816c3"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_elbow_3_negative",
+      "files": {
+        "control.json": "8d2f6fcdf034cb5468f2226c57d7ae79de3070523f12bd23a683c698c9c56b22",
+        "diagnostics.json": "685429fe9dd90cae5b5ac23b492584cefaf9454e33ec28115007844cfd200958",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "25638d47b92a4be3d2527ffba8b78296821420f030026ac55c2fa2d808509907"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_elbow_3_positive",
+      "files": {
+        "control.json": "25f1915f20ee4bdb3518a3d116aed3bcc1d209e428c34c8d61ee0157e9ec3a2f",
+        "diagnostics.json": "27831388f8a5c6402ee60811ee9d5e513cd7b3cbc900249cd525c5e343ca0d3f",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "7e443a83e7ae4759f35f8d2207bef5a3c52d4d452c750f3155663e2d918537bb"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_elbow_5_negative",
+      "files": {
+        "control.json": "c617c3b9ae172e7724e7bdb84377bfe2039134daeb8bed169c0189e57f66d2fe",
+        "diagnostics.json": "f1daacf5e6a66f2d9094424f97e90b2854f025e38ad6026f82f0f65cc0410099",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "9bccb01b4042fa972341bc293c822f1f2d02b4bd1d60d769010aa4845fbfa0de"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_elbow_5_positive",
+      "files": {
+        "control.json": "b65e78112c8e5f7a11503ccca3de3fd2402491085ed1817d8c7cded8d940f3c4",
+        "diagnostics.json": "dc59cf65ec844ca09a984ecafbbd7f39399f6367e6686105c21eb14536aa92fe",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "2e1ecd13dae68d5ceaa2ad0536ec4654ea672a16f00ca5239fdbd3533f7007ee"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrist_y_1_negative",
+      "files": {
+        "control.json": "8fc01f242cea0b7a8392a34dbc5dc5f81af6c1d4963d631ebe7263ddb8dd07cc",
+        "diagnostics.json": "1bf7f71b5461acd40603e26c0020b4c02cf1ceb385d5186023e11e47e1f0a2db",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "305c3a1cc636ad4bbf7dd483635c41baf64128e93daa0ee9421ae0a62e08ac25"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrist_y_1_positive",
+      "files": {
+        "control.json": "30fef92feea052bd1b464afa3c722c023ec804851ffd7a14f7c6205048252cd9",
+        "diagnostics.json": "e070fba2e3cc56be969e74b46b5ab38ddfcf25aa0fd48bb1eca69910d61a5591",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "5387ee4515c62595caa5519908cfb85f8460972796b7ff4b54f66033e335a01f"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrist_y_3_negative",
+      "files": {
+        "control.json": "5acf29e82100c4758f984e7ccbb105aec306c9931b1adae9e7e4c6d09c2d094a",
+        "diagnostics.json": "d3768aed20b07b8295deb67bad742f43cdd9e82c8ef0f318316fbbc8f5fc1230",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "b86b6e1e11fab76ddd20e3199fede1dcbd7d15be26f08482212de4eb5cf79dd8"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrist_y_3_positive",
+      "files": {
+        "control.json": "6829f138edbc296fb7f4bf158b4e59aae3ac5e57de93fd9e7e61cf0db2598286",
+        "diagnostics.json": "136e60b74d2b095f0646b6e8cdf84e2950a5551e1cf600b909ca7d86e7e51ff4",
+        "maps.npz": "df9dcbb8d2170e95867bd701e2fb14344e76f455f59cec8d46c7c38ad2b8c655",
+        "reports.json": "b859db0a45820d74bca1d5ac3ee3c9f94c1e71d46a8f99671137eef14b7c7ae4"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrist_y_5_negative",
+      "files": {
+        "control.json": "41fef772d70e939a8b4ebeda84977c1980c09ca91277459806404b63f428b351",
+        "diagnostics.json": "e215b9a2d2bb1fd4bf2e8d6c1f0332bc0429b37480effd4d52fa99def6c80d1a",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "02404c044dcc5197e4688b6cb536ddc8e291acb875a72e2a53486fcfd0b6e857"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrist_y_5_positive",
+      "files": {
+        "control.json": "61e11de8b7649431531dbdc67b77f49f5d0a1474c55f053f90c810515811ca75",
+        "diagnostics.json": "1a236a012b3108e048fbf1ae0baae4a627b5a9b9ea6f7eafc753dd7626e80a3f",
+        "maps.npz": "df9dcbb8d2170e95867bd701e2fb14344e76f455f59cec8d46c7c38ad2b8c655",
+        "reports.json": "126e152b8f7ec640a86c21f6abb1ae35acf7bec32f37ca9180466cdffb8bc538"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_opposing_elbow",
+      "files": {
+        "control.json": "45c9978713f6bcb87f3f9bc0f9f30d1167d7f5db19989faac0419bd91dab84fd",
+        "diagnostics.json": "7cdf830271e3e7954d31d834a43be12edb5c570d7ac75f6b4b824112300ac380",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "d145c66560b67983ece4a06ee3662d3242d2054b5672b6394bef5a29f35a910b"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_missing_before",
+      "files": {
+        "control.json": "c42406b654dd18c82b001a8e25084f1a2aeff1fa3a3b9bd3354bb47f81b24cdd",
+        "diagnostics.json": "ebfecfea0c88bcb23ec845edce2d88adab3ae6ceea568bb3e22d103ef747c58f",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "c1efe17867abf40796bfb67407d85bb49af3990c3708cc4b4fa6b4ae27b0c76a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_missing_during",
+      "files": {
+        "control.json": "c7ef08217bb3d7ad8e20000a91914eb9ba023d6bd25de7f0d6b0284611ba6df4",
+        "diagnostics.json": "66c60ef9e3a6c27ce6e57bc33f22cb64af77aee3a1a2c9c0eea66dbdb4e20e55",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "ade180db68d803201e25fc1debdaa55ecce4148d7161c56710805cb8573876a9"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_missing_after",
+      "files": {
+        "control.json": "eaec8ed24caa48ce9eaecae12d51fa33adc59aca78d64fb41804b704990f650f",
+        "diagnostics.json": "3922927f5563502330092d553ab6129dd8b1d35df7298e620e9bd06683d6d740",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "bf85a28857a9d3da0488897b177180e3a94996ffd48eece683f52d3b28f6fd2c"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_boundary_elbow",
+      "files": {
+        "control.json": "ded4e37e591365d89f14ecbfbfe5fbcba592c47cb0e3405077cdd1e653845120",
+        "diagnostics.json": "fe1b3de4b9f07a048b66f7418bddb1cdad1a3dbea169cb105276b01d933a1d1b",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "ae22ab5ad92095f5633c3cb48fd0815938a28200e4996f4321ed34b159091c8e"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_backward_join",
+      "files": {
+        "control.json": "49908edbcf50bbb8f7571994ee0cedf3a7e7a5fdf3c0002ff5760585ba99e0dd",
+        "diagnostics.json": "a0c3b7943854e7c19be7d4635a347a7f5ff1edd7af36261f0b11c481584b3cfd",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "31c044ff7af3977f6ac67fe80290a11dc6d5d59c5b8bed887054d3d79bd2e9fc"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_identity",
+      "files": {
+        "control.json": "feae04134837fb15e4324d58062b57a47ecd937d302f97712ea96ea66834b611",
+        "diagnostics.json": "ff75ab6bfaa721df04e6ffc013680c1e89cf885171b867f486d9706809220629",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "017e02d05e0628697a766d615e4c4698e30e67e7fe866e0ab926d2e67feab76f"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_timing_only",
+      "files": {
+        "control.json": "59dd32524257b2e4b97cdb60c8495c19259c49be02522e661fe86bc8fbb126c9",
+        "diagnostics.json": "425cb55d230f64930e275b77f76d8b55289e8e661805a855597fa92b8246432d",
+        "maps.npz": "01db3b91604d897063beea943f8b5ea89a0f44a4e4b204997c2f5d25ead3bc34",
+        "reports.json": "840c961b1737482aed43cae2c5d6ea9da7545a04fed43bd3673db5b04a370ade"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_wrong_map",
+      "files": {
+        "control.json": "f71373959f1b9610988153b2118fc51be898fd1bbd363815bbed3774db1fee58",
+        "diagnostics.json": "16de0288edb67df1accb22177831f96a23ba4a1955c1f47fb54ec7be8eefb85c",
+        "maps.npz": "3c7887e4e4c649822e5b0a9b9bc78a5501acb5e2680395dc69347b1b4b15e43d",
+        "reports.json": "57c2a0447c1cb3fd195fac010c692a12285a9959400fcd3c4fc5bb596b3c941a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_outlier_0.2",
+      "files": {
+        "control.json": "b095633cedf331c6bdd5cc33af102c86860fbbc0a2b609880e1b2b13a02870dd",
+        "diagnostics.json": "f301543e2b81c9becf3fd291a628d35754971bf20cbbd7f821cbdc1962744c0e",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "40cf5e2aeb5ef2af103927bf3e29e66c91585aa766c6fe73f30e182e9838995d"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1340_0.75_outlier_0.5",
+      "files": {
+        "control.json": "6f14a42fa4e06cfd9a73b01096a85495c21f31f91666342589b6f405e69fb765",
+        "diagnostics.json": "b947a4c99029ce88c086ecb2c7dfe5d2a7a1473667c494f68a7c0bde06b36da8",
+        "maps.npz": "f01bf902e3d7434083a2b9b7f5c1ffda8f276a68dae04d34e64566f5dfa24255",
+        "reports.json": "8897ccb297f792025eb5bf6351de2508c32a6f26efd890b540a14ca8c0b59c6a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_elbow_1_negative",
+      "files": {
+        "control.json": "114d51b463e183473bc1d402947b200bde070b9994119d71b59b072224ce6913",
+        "diagnostics.json": "cfd19a836d13825487d3c1f62409f2ac0295f339f3b144b2e8fa43be9eb4f082",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "c2cf3aa6755ff95cd4f964e1de56fc28833ff13cc59c6144b1c93af75d5965d9"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_elbow_1_positive",
+      "files": {
+        "control.json": "ca6c3abbefea7b913626dd8d8199c78ae7c63587bd36793cfe52e561ecb979f6",
+        "diagnostics.json": "ba9f815568e19f4099f87410b69b0e1d46895ed89782946ceb8521527b98b2d9",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "2968460fa3d885d2555a2335c970a8114aefb25662dc27d2304bd1007196e381"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_elbow_3_negative",
+      "files": {
+        "control.json": "1aa355d704fd89e25ac0ab993f5b124bd1215ab819b979f6b304e741c5dd6a72",
+        "diagnostics.json": "ea3ad3ca6c1ad8fc0be031226261a8e01241e5ea55b97eb8f29c9a30432204a1",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "410ebb62fc16abe71a2ec5b870eed65514e1367b62c005a7ed16283181fd082a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_elbow_3_positive",
+      "files": {
+        "control.json": "4eeea3679bf18d73e64ded69b1703278c43250475be89b1db16022df34295a1c",
+        "diagnostics.json": "0644b3f4adb29917d54fc5fefbddad4f45db70d8626b9ba95604763ca700a490",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "7793a013a3339073f6eb91eecd19c5574ddfbbcd48f2a6ce551b389f6ee25ba3"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_elbow_5_negative",
+      "files": {
+        "control.json": "dbabd6a6d6eb4781e6926cfa3403d6abebe8ff4b4af5934df13cc82b24e3ff16",
+        "diagnostics.json": "7a21963d47e8d7aebf5e8a2d3363a270a40d2160cd38e51dcf6dabf20690466f",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "89e2ca5fa9e7e7f4be088947b2e1c6fccf2d76cea4cb69f019709d5ff5288e0b"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_elbow_5_positive",
+      "files": {
+        "control.json": "cea319ebbdfab0cf0912a9a526b53e294d4235a668b54cbf6c2532de114d9f5b",
+        "diagnostics.json": "58bcfe688b72fca2191faa9d25c090f5066284dc305f411293efb0bada648c0c",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "e50d4a56e0c6d4daf06bd6c6dc5485d39c77a126c0aa18f1389f7d1d044c579f"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrist_y_1_negative",
+      "files": {
+        "control.json": "13a16a3b98d53aeef501477918eb97de495eeeb91d4f23169ff09f267ae7ecc1",
+        "diagnostics.json": "869089da07a47e62dd780d14e892a730be8953613404fc4a3ded515537b8bcc0",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "37ceb3af29887caed0b28c831c37382f6837784ee142a43384f963c66cdb3540"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrist_y_1_positive",
+      "files": {
+        "control.json": "688e7c6ced2d6cd98367783377446c185dd0de6e1b12c972c680ce5334bf40b9",
+        "diagnostics.json": "ee2bf7ea69a6e6e93976197ea71d3b894ac2321e211b52f11fed53891d094931",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "75c74069a8f0f45ca1f7058788a910d7962bf4e06a2e31571dbdd0eb053f0a1a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrist_y_3_negative",
+      "files": {
+        "control.json": "27d78809f23a17a281a552359dc9c4bd89d8c0f1f457fbbc174d7071b33887fc",
+        "diagnostics.json": "230552d7a07d29d9e57e6b68bfd225f5f03d708269a91c66d14b07065710d6f3",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "415a6cb3f7dc6ea756d5fe9b538cea8344330223b158b6fa12f9e431196993fe"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrist_y_3_positive",
+      "files": {
+        "control.json": "03888d40793f6b1f4ddb524516bdbd9608d299525f37c124d7af2e17896952a7",
+        "diagnostics.json": "6086dcf9cfb922fc85411759a178d10cdd907d4fa9a5632b1291af1ae1864d83",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "3341de2f4fc4a58b92a32b8187fbc3f82174bc984e1c13c4155797852a8f8b0a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrist_y_5_negative",
+      "files": {
+        "control.json": "90927581b373ba3a64ced555eafc2ec2a02f18dbaad8b7ffeb1809105e6f019d",
+        "diagnostics.json": "f8d0ae7f94d482ccdeb6e89f026f4eda8aa509711500d6d96d3e286632a53ce1",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "b458ce116217a884470ee8c4edea6392c7d04849920341a426161741be43596b"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrist_y_5_positive",
+      "files": {
+        "control.json": "95b279d610f447b124051362497f6687fc2dfbdb7c8b5201afc8db69c5ada106",
+        "diagnostics.json": "d2228a0d8a36b5b07120210131f05755339a4d669e1f2868ae8a5b432304de0b",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "f8ed6b03b27b2cff85deefc7c68e8eb8eccdda3a9716ffb3d9dcdf7c4c193c0a"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_opposing_elbow",
+      "files": {
+        "control.json": "44a52a3a934b2a8690da7694a0c84109f29a25afa286b140f132ad0fee0ac2e0",
+        "diagnostics.json": "0c9718e469c800f32510622a88dacb63244084447e476ff25e09cb3edcfcde94",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "e76b8552ca34416fffad4909c91431a4f38374d4c5a6429ec4f23a613ad70f7f"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_missing_before",
+      "files": {
+        "control.json": "c7339f3c83ca6956e12ba82214e196a5be736fd67dcbb7fac3578175370529a6",
+        "diagnostics.json": "4d705ff6cece0ad149a737d938d92b9ded7f275664ab4b3b714f1ec85264f2f4",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "749cbb4ddb5ad33beb45f2d611694823942bce9a8f6fe0b82fe96da1e86aaee7"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_missing_during",
+      "files": {
+        "control.json": "e2d275a34a5df7ebbb3c788731afbbc60654afc95bc15aa88cbcb5c5f1e110f7",
+        "diagnostics.json": "829a0f96db00169a4de5bf0254957da75db8d88cc84c0b9b41a1a9a7ae86b955",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "da530f6c55b2fa8fe5ed1ed61fbc0d253d0f09b3018e41bb2e9c4412b980f780"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_missing_after",
+      "files": {
+        "control.json": "237bea75de68e6f57c3d4d838b181d5e9a5bf7cca498d8ab3fe9efba5ec525aa",
+        "diagnostics.json": "686e32a8846e4e0465b4f2f2bc429db783fe494eb32cf15cb5d2875a54183638",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "ed2cd5380ad9a6268229bd38a238c8c5b9f3064e4b3ad27735e740802a812252"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_boundary_elbow",
+      "files": {
+        "control.json": "a6d0db6f0fabfa51f11801d15201541e4fc2e1e3ebf5fc1e994e9c850e91cfe6",
+        "diagnostics.json": "92aabeec73f4ced875f3d53fb5bef2f5499f3a3d5ba5730dd9c2bede35d74402",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "e251d955b3523b8505345e6f06917d1299c894028286714528bffa0397327aa2"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_backward_join",
+      "files": {
+        "control.json": "2e36cb2ff404557a020a5d1b2dfb0919b11461236aa6d7aebdebba1ede0ec4a3",
+        "diagnostics.json": "619d11a99c9a7bc1aaa5a047a4b94fabfcef545e741d64e5cc615a0276624ad6",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "1157187f7d524c916a25396c4a15d49e6f02326012841463b0909a11612d01a5"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_identity",
+      "files": {
+        "control.json": "7a7becf95db446727ffca60c4860729a4635ff0c44340d93a487a09576447c8d",
+        "diagnostics.json": "d098b26bf291e8ba31964d8e32df59686cad550c999103a461ac9cc4e83203f3",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "481f2e618d746a976a1ad64e39fc741b78b7f0d452299d6d29ebe97463a6a01f"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_timing_only",
+      "files": {
+        "control.json": "93f7ab3125217ae1eab97dd93797f286215463c96ef1528e729f6c6d19470c15",
+        "diagnostics.json": "e2695aba0c50314b80c20a1422579e508e0487370d7f6025afb89914a284edf0",
+        "maps.npz": "7564eaaaf551f8aa9c108c0d5ecd484e3e2789e1ff099a90a37fcfd04892c9ee",
+        "reports.json": "78cbff29fe259c66950c881dd3e61206d8a4a1b8b6091ef9214c2464084fe0ed"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_wrong_map",
+      "files": {
+        "control.json": "bcc37fbab144c3c748804ed34dbff7723a6835f6cc10eb4bea3e3eda4cdcc0a5",
+        "diagnostics.json": "55f327cb618b2172bda0829c42f82661944fbf0e7d31f1f30bd7c275324d6497",
+        "maps.npz": "e9e8b1372300ebc0401504e228b503482a6bae2fd925c4f6a30c4e8ac1b32cb9",
+        "reports.json": "64c5fb97a811b91fc32702f81940f6e2527e56bcb62fb9f52a2e2db2a9fd87aa"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_outlier_0.2",
+      "files": {
+        "control.json": "1525f36d190aeb37cf3bffe3fec3f31568d18157fb3c101284b8477a645ebe55",
+        "diagnostics.json": "f5e073eabe628fd5179e68eb5ec0b1d2495771ef2a6d97a839671dada4d3ebc5",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "50436e193ff88820e3fa2b4172f9f70c9c88e1152287f41ecb219ee5e8fad3ee"
+      }
+    },
+    {
+      "case_id": "extension_20231124_1346_0.75_outlier_0.5",
+      "files": {
+        "control.json": "d13c9580b757771cec2fb80a1190bcc91f3f53a2e8e997695b2c25f83ec5d213",
+        "diagnostics.json": "6a0892cacedf09e0425dbd13492c85558592fed0c99ab3c62c4c0a09e7293669",
+        "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+        "reports.json": "815526c48ef2158f3a1174e409e543a02ebe890f0c9ba3fca3baeab9a0268eba"
+      }
+    }
+  ]
+}

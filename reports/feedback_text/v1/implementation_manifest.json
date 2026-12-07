@@ -1,0 +1,19 @@
+{
+  "path_root": "repository",
+  "sha256": {
+    "scripts/export_feedback_text.py": "a36ad07154ab9fa75a488911f294dea8282598c06e56e74e363f66f1770c9a8a",
+    "scripts/prepare_feedback_review.py": "713708b31e232e14faa62a08043079d54c1d23aa1a4fb0f6ba125a4361c1e42c",
+    "scripts/verify_feedback_text.py": "1bc244e03c1ee94dcfe844801dadfb95afbcf48742b7873883d276bd92b53be0",
+    "src/taichi_motion/alignment/feedback_text.py": "62a60a99db2d273d2387a96b7bdce0260a29b388bff1bbac9e69bb2eb5fbe19a",
+    "tests/fixtures/feedback_text_v1.json": "42a2dcc133180d547b1bdd1d8066551095f0d388a9ad4e725752a0840d03d7bd",
+    "tests/test_feedback_text.py": "8525b8a412fcd246ef2d9ae19dc7c4475ede68dfb88c2447becaa0b93a221c7b",
+    "tests/test_feedback_text_export.py": "df062d4389de75213c745482a0ff473b4d9a667578e5f3fc78a1648097a5b09e",
+    "tools/feedback_review/README.md": "8a526a3e4a27e1da904160c05e96d07525d3f7ad1275bb7654eeeade69a1611a",
+    "tools/feedback_review/app.js": "fa3d5ef7527a2625d72206552c37e955348d0f6b61483132c7c98fe019e3ad9f",
+    "tools/feedback_review/check_ui.py": "0487bfb668b095830a752cc84b2fd22889a761558275cc5723d43d6bdae26792",
+    "tools/feedback_review/feedback.js": "32d33054c3d1df2c69498174eed74a22ac6b674f1a01e584ca18c8b3b875f409",
+    "tools/feedback_review/index.html": "5ddf1e60b6e8188b2fed8f78b0812d6b394ce1351d750281a8b86eeb73aeb231",
+    "tools/feedback_review/style.css": "319a714fdc8ff0588dbdcc9d4639a7cfcc4cfe53fc81563ca53c5cb594cb5069",
+    ".gitattributes": "e7c9f75baeba81950d62c71f847552e18b4ebd6faa36c4353cd81227811cfa49"
+  }
+}

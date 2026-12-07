@@ -1,0 +1,6 @@
+reports/video_integrity/20261106_working/1355_detail.jpg
+reports/video_integrity/20261106_working/20231124_1334_01.jpg
+reports/video_integrity/20261106_working/20231124_1334_02.jpg
+reports/video_integrity/20261106_working/20231124_1340_01.jpg
+reports/video_integrity/20261106_working/20231124_1346_01.jpg
+reports/video_integrity/20261106_working/20231124_1355_01.jpg

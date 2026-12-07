@@ -1,0 +1,60 @@
+{
+  "alignment_hz": 5,
+  "variant": "normalized_image_w9",
+  "segmentation": {
+    "FIXED_WINDOW_SECONDS": 15.0,
+    "ENERGY_SMOOTHING_SECONDS": 1.0,
+    "ENERGY_MINIMUM_FACTOR": 0.6,
+    "ENERGY_REFRACTORY_SECONDS": 4.0,
+    "ENERGY_CHANGE_QUANTILE": 0.9
+  },
+  "angle_segmentation": {
+    "analysis_hz": 10.0,
+    "minimum_segment_seconds": 2.0,
+    "pelt_kappa": 1.0,
+    "kernel_penalty_weight": 2.0
+  },
+  "scopes": {
+    "margin_seconds": 2.0,
+    "ambiguity_temperature": 0.1,
+    "local_solver": "symmetric_p1_steps=(1,1),(1,2),(2,1);reference_endpoints=anchored;query_endpoints=open_within_declared_scope;corridor=declared_scope_only_no_additional_sakoe_chiba_band;unsupported_cells=declared_penalty"
+  },
+  "encoder": {
+    "sample_hz": 5.0,
+    "context_seconds": 5.8,
+    "hidden_dimension": 64,
+    "embedding_dimension": 32,
+    "kernel_size": 5,
+    "dilations": [
+      1,
+      2,
+      4
+    ],
+    "temperature": 0.1,
+    "variance_weight": 0.001,
+    "steps": 1500,
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-05,
+    "frames_per_step": 200,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "variance_floor": 1e-06,
+    "gradient_clip": 5.0
+  },
+  "timing_success_thresholds_seconds": [
+    0.2,
+    0.5,
+    1.0
+  ],
+  "threshold_roundoff_seconds": 1e-12,
+  "mapping_change_tolerance_seconds": 1e-06,
+  "noise_seeds": [
+    20261016,
+    20261017,
+    20261018
+  ],
+  "noise_sigma_coordinate_units": 0.01
+}

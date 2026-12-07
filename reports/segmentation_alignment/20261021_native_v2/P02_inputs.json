@@ -1,0 +1,55 @@
+{
+  "recordings": [
+    {
+      "recording_id": "20231124_1340",
+      "native_frames": 4801,
+      "native_duration_seconds": 240.0,
+      "grid_points": 1201,
+      "usable_grid_points": 1199,
+      "usable_grid_fraction": 0.9983347210657785,
+      "unusable_grid_seconds": [
+        0.0,
+        240.0
+      ],
+      "coordinate_space": "pelvis_scale",
+      "tracking_status_counts": {
+        "selected": 4801
+      },
+      "extraction_seconds": 139.90599999995902,
+      "eligibility": "computationally usable; complete domains retained; no correspondence/technique labels"
+    },
+    {
+      "recording_id": "20231124_1346",
+      "native_frames": 4625,
+      "native_duration_seconds": 231.2,
+      "grid_points": 1157,
+      "usable_grid_points": 1155,
+      "usable_grid_fraction": 0.9982713915298185,
+      "unusable_grid_seconds": [
+        0.0,
+        231.2
+      ],
+      "coordinate_space": "pelvis_scale",
+      "tracking_status_counts": {
+        "selected": 4625
+      },
+      "extraction_seconds": 133.6720000000205,
+      "eligibility": "computationally usable; complete domains retained; no correspondence/technique labels"
+    }
+  ],
+  "hashes": {
+    "data/external/professor_share_20261016/20231124_1340/original_20231124_1340.mp4": "6312ce67ddcab0da8dea3151f305cd1d11eb78df9ed4ccb7c5bddfa521db2231",
+    "outputs/segmentation_alignment/P02/20231124_1340/conditioning/20231124_1340/conditioned_pose.parquet": "c794e1fd91712d4f021ab40c8d013d0960d4a65e9731c131de9ed0b83c148468",
+    "outputs/segmentation_alignment/P02/20231124_1340/raw_pose.parquet": "b6686305b2f1cbcc09d33b07cb70c6de621aa4cc588f5ee50e5c2b8f642ccfb9",
+    "outputs/segmentation_alignment/P02/20231124_1340/extraction.json": "c3e4d9b88695316e777f0691ad347401546f2c82ae10508c1b79c011cf856a02",
+    "outputs/segmentation_alignment/P02/20231124_1340/conditioning.json": "4d718fd95120e35cd6d8bcf83a48e3527622d8c1b21f72882e5e4755e3fc7f2c",
+    "data/external/professor_share_20261016/20231124_1346/original_20231124_1346.mp4": "bbfd580ad20f2046c5c72936fccc71d8ad2dfcb3e279b91734213910ec8f8b0a",
+    "outputs/segmentation_alignment/P02/20231124_1346/conditioning/20231124_1346/conditioned_pose.parquet": "0a2719cf059151cfe7d7a53724ac57308e0ae123e15efa6223d9d63e88abe055",
+    "outputs/segmentation_alignment/P02/20231124_1346/raw_pose.parquet": "937648e4a74af84f4932c15bbad8624a5264d00843ae9b59d0d4a1e8425f172c",
+    "outputs/segmentation_alignment/P02/20231124_1346/extraction.json": "88dc98a06a07919eec0b3e15a9bb32a91bebf17444e5bee1835f70ae2c7c15d9",
+    "outputs/segmentation_alignment/P02/20231124_1346/conditioning.json": "8a2aa908d2a4eed2ec30a8b2426dbf0b9bbc64bcea3dc83e3607c99d52c4577a"
+  },
+  "screen_sha256": "769a9a473cc391148a0a00689065cc70c24ee39cf110049203c11304b22faea2",
+  "script_sha256": "d5415b1a86f3fe539b6ac16efc1239641de701d7171821824c7dff0236acb331",
+  "before_alignment_scores": true
+}

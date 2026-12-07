@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-06",
+  "pytest": {
+    "passed": 1446,
+    "skipped": 1,
+    "warnings": 63,
+    "seconds": 326.87
+  },
+  "protocol_hashes_verified": 53,
+  "protected_hashes_verified": 8,
+  "preprocessing_script_hash_verified": true,
+  "local_document_links_verified": 30,
+  "independent_review": {
+    "reviewer": "source_validity_review",
+    "important_findings": 0,
+    "verified": [
+      "retained centers originally emitted and clear",
+      "retained signed means unchanged",
+      "duration conservation",
+      "parent cut and unknown counts",
+      "no-removal episode reconstruction"
+    ],
+    "no_removal_reports": {
+      "confirmed": 608,
+      "expanded": 568
+    }
+  },
+  "method_promoted": false,
+  "scope": "Local source validity conditional on saved poses, S3 and maps; global matching and MediaPipe state unqualified"
+}

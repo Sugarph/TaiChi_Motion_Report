@@ -1,0 +1,3 @@
+window,component_intervals,episodes,intervals_with_episodes,total_component_seconds,emitted_seconds,short_candidate_seconds,boundary_excluded_seconds,alignment_sensitive_seconds,invalid_correspondence_seconds,insufficient_observations_seconds,missing_center_seconds,no_persistent_direction_seconds
+1.0,380,244,154,3598.7999999999997,274.20000000000016,70.20000000000013,358.8000000000002,1986.5999999999995,8.800000000000182,1.6000000000000227,0.0,898.6000000000001
+2.0,380,118,88,3598.7999999999997,167.1999999999999,19.000000000000178,744.3999999999999,1721.9999999999998,15.199999999999974,0.0,0.0,931.0

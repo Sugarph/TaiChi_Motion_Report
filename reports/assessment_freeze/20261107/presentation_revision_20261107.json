@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-07",
+  "purpose": "Narrative revision for November11; text feedback proposed only",
+  "baseline_revision": "b561b70",
+  "historical_manifest": "reports/assessment_freeze/20261107/artifact_manifest.json",
+  "historical_manifest_handling": "Original presentation hashes refer to baseline revision; all other original entries verified unchanged.",
+  "sha256": {
+    "docs/weeks/2026-11-06_assessment-s3/presentation_material_2026-11-11.md": "8893ab2dde5608f9768b32b66d28a6c02857bd58a8b3555ab8b6fb237e0523df",
+    "docs/weeks/2026-11-06_assessment-s3/presentation_script_2026-11-11.txt": "f6cee418ea87e236d507bd140313880f12e62cc5faaece92fbeedf33b6ca4e42"
+  },
+  "validation": {
+    "local_links": 17,
+    "primary_and_comparison_calculations": "verified against saved sustained summary and worked examples",
+    "numerical_evidence": "unchanged",
+    "new_experiments": false,
+    "text_feedback_implemented": false,
+    "canva_edited": false
+  }
+}

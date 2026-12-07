@@ -1,0 +1,6 @@
+{
+  "type": "analytic unit probe only, not an empirical matrix case",
+  "wrong_clock_seconds": 2.0,
+  "max_absolute_residual": 6.860497997771531e-15,
+  "limitation": "A repeated phase can have no visible residual despite wrong correspondence; reporting cannot resolve it."
+}

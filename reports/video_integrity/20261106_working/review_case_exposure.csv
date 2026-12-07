@@ -1,0 +1,17 @@
+scenario,case_id,reference_id,query_id,reference_target_cuts,query_context_cuts,note
+confirmed,R03,20231124_1334,20231124_1355,,,Context overlap is not proof the mapped event crosses a cut
+confirmed,R04,20231124_1334,20231124_1355,,,Context overlap is not proof the mapped event crosses a cut
+confirmed,R05,20231124_1355,20231124_1334,,,Context overlap is not proof the mapped event crosses a cut
+confirmed,R07,20231124_1355,20231124_1334,,158.25;161.8;163.7;166.15;168.2,Context overlap is not proof the mapped event crosses a cut
+confirmed,R01,20231124_1340,20231124_1346,88.6;90.5;91.85,,Context overlap is not proof the mapped event crosses a cut
+confirmed,R06,20231124_1340,20231124_1346,,,Context overlap is not proof the mapped event crosses a cut
+confirmed,R02,20231124_1346,20231124_1340,,,Context overlap is not proof the mapped event crosses a cut
+confirmed,R08,20231124_1346,20231124_1340,,,Context overlap is not proof the mapped event crosses a cut
+expanded,R03,20231124_1334,20231124_1355,,,Context overlap is not proof the mapped event crosses a cut
+expanded,R04,20231124_1334,20231124_1355,,179.35;183.45,Context overlap is not proof the mapped event crosses a cut
+expanded,R05,20231124_1355,20231124_1334,,,Context overlap is not proof the mapped event crosses a cut
+expanded,R07,20231124_1355,20231124_1334,,158.25;161.8;163.7;166.15;168.2,Context overlap is not proof the mapped event crosses a cut
+expanded,R01,20231124_1340,20231124_1346,88.6;90.5;91.85,,Context overlap is not proof the mapped event crosses a cut
+expanded,R06,20231124_1340,20231124_1346,,,Context overlap is not proof the mapped event crosses a cut
+expanded,R02,20231124_1346,20231124_1340,,,Context overlap is not proof the mapped event crosses a cut
+expanded,R08,20231124_1346,20231124_1340,,,Context overlap is not proof the mapped event crosses a cut

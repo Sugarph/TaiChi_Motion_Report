@@ -1,0 +1,6 @@
+{
+  "role": "Post-outcome explanatory stratification; no altered truth, thresholds, predictions or primary gate",
+  "theoretical_minimum_truth_seconds": 0.18,
+  "explanation": "With predictions at least 0.6 s and IoU at least 0.3, a fully contained truth event shorter than 0.18 s cannot match. Applies to unclipped target episodes on known support.",
+  "new_one_second_controls": "Existing helper uses rectangular interventions below 2 s; 3/5 s controls use 0.2 s ramps."
+}

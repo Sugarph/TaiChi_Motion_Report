@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "reports/source_validity/20261106_integration/qualified_report.json": "4a64addaa6095b942308feed69c13b2f0feef1f579fccc1d931bd768e8a2b827",
+    "reports/source_validity/20261106_integration/README.md": "a24eead58f174565d66620eb9c570f19c9f3b14e9ca5b82a8475efe37b16c616",
+    "reports/source_validity/20261106_integration/validation.json": "7a34c131e97763f2c4a3992932007dd5ac10c9e9dc01edde6633e6320f09a178",
+    "scripts/export_source_validity.py": "07992c83d00e907b7caf6df09b6785098839ad7f4ac946d32eace6018cbc9871",
+    "tests/test_source_validity_export.py": "96b8a14cb7e6cd720d10a4a9db338f7c2b087b24e1a7977ed9e94933704d7b54",
+    "tools/matching_review/app.js": "cbc8994cc1d16fee42398657dbb236e89ac14a27dbdc0a1772f69eab8d856b12",
+    "tools/matching_review/index.html": "694a12974fac34e9eeaaf00bdf335ac7723a67bbcdfe0e1eb784505543950793",
+    "tools/matching_review/validity.js": "7049854518a27426fa4a16aaa88c4550933382da5f55d6f0ae9e4397048e0ae6",
+    "tools/matching_review/check_ui.py": "5d709702ed0b0b343b615c2c4801f8d858ed7fede5e08bf9ff5ebe1a4521b2a8"
+  }
+}

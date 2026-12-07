@@ -1,0 +1,156 @@
+{
+  "schema": "reference-feedback-v3",
+  "controls": [
+    [
+      "identity",
+      0
+    ],
+    [
+      "slower",
+      0
+    ],
+    [
+      "faster",
+      0
+    ],
+    [
+      "nonuniform",
+      0
+    ],
+    [
+      "elbow",
+      -10
+    ],
+    [
+      "elbow",
+      10
+    ],
+    [
+      "elbow",
+      -20
+    ],
+    [
+      "elbow",
+      20
+    ],
+    [
+      "wrist_y",
+      -0.1
+    ],
+    [
+      "wrist_y",
+      0.1
+    ],
+    [
+      "wrist_y",
+      -0.2
+    ],
+    [
+      "wrist_y",
+      0.2
+    ],
+    [
+      "range",
+      0.7
+    ],
+    [
+      "range",
+      0.85
+    ],
+    [
+      "combined",
+      -20
+    ],
+    [
+      "combined",
+      20
+    ],
+    [
+      "missing",
+      0
+    ],
+    [
+      "jitter",
+      0.01
+    ],
+    [
+      "outlier",
+      0.5
+    ]
+  ],
+  "hz": 5,
+  "window_seconds": 24,
+  "window_center_fractions": [
+    0.25,
+    0.65
+  ],
+  "development_sources": [
+    "20231124_1334"
+  ],
+  "reserved_sources": [
+    "20231124_1355",
+    "20231124_1340",
+    "20231124_1346"
+  ],
+  "note": "reserved transformations; source recordings previously examined; not participant holdout",
+  "minimum_coverage": 0.8,
+  "minimum_direction_fraction": 0.8,
+  "angle_reporting_threshold_degrees": 5,
+  "position_reporting_threshold": 0.05,
+  "engineering_gates": {
+    "known_angle_error": 0.5,
+    "known_position_error": 0.005,
+    "estimated_angle_error": 3,
+    "estimated_position_error": 0.03,
+    "estimated_clock_mae_seconds": 0.2,
+    "duration_ratio_error": 0.1
+  },
+  "ranges": "5th to 95th percentile excursion on the common 5 Hz reference grid; descriptive, outlier-sensitive",
+  "promotion": "no automatic default replacement; preservation and timing gates both required",
+  "normalization": "reuse pelvis-centered torso-scaled 2D; do not renormalize manipulated coordinates",
+  "segmentation": "native per-recording S3 recomputed, fixed across aligners; still sees the arm",
+  "models": "frozen seeds 0/1/2; explicit baseline coarse scaffold; no TCC exclusion",
+  "hashes": {
+    "outputs/segmentation_alignment/models_20261021/seed0/model.json": "3f6aacd1b63ff509f84e31efb987a54118a0e369731921eb576e6e723bc05ea2",
+    "outputs/segmentation_alignment/models_20261021/seed0/training_embeddings.npz": "8b45cbc59575f5e3f5cb901a6365c9c4c7a6419f2df5c603ee437c29b2937b52",
+    "outputs/segmentation_alignment/models_20261021/seed0/training_history.json": "addabb6876bc79dcb0f6a38c06e1dddeeda9a58ab8dc77eff1e37e7d9b00e006",
+    "outputs/segmentation_alignment/models_20261021/seed0/weights.npz": "736fa2047a162ee760942db716ecb64ca33a9d16dc4f5c6dec2280a4ffec5a05",
+    "outputs/segmentation_alignment/models_20261021/seed1/model.json": "ff6ffd96babd864b011e89675ffff80937dae02f52f37964c5263cd4ef9fe82a",
+    "outputs/segmentation_alignment/models_20261021/seed1/training_embeddings.npz": "3da69bf21e44f235a50a55e6aad1a2d581676682e660f669c6cd2235cf972bfb",
+    "outputs/segmentation_alignment/models_20261021/seed1/training_history.json": "58db687bf66c3bd812e68b036ec2621b03aed47cdd33d7ccec5d163868b3670c",
+    "outputs/segmentation_alignment/models_20261021/seed1/weights.npz": "337199d8ead95031b074aab664cf0d3b8b2df3abf00c5bbcdd3e8abaddbfef75",
+    "outputs/segmentation_alignment/models_20261021/seed2/model.json": "70916cb93a36161903a275399e4529c0724565547954af37558f85ee2760a295",
+    "outputs/segmentation_alignment/models_20261021/seed2/training_embeddings.npz": "ab687d430adfeca8a86814390dd8fda3e78324b834198326c9fdc01a00d9118d",
+    "outputs/segmentation_alignment/models_20261021/seed2/training_history.json": "99b14ef41e1dd105e66e09e84588a3e9e3c5156525e1c649e2d9461e66329415",
+    "outputs/segmentation_alignment/models_20261021/seed2/weights.npz": "af14223a6eb28bb6f11ce1fa11deccbb8edc264428d6b35c50fc910d5c33cdec",
+    "outputs/segmentation_alignment/P02/20231124_1340/conditioning/20231124_1340/conditioned_pose.parquet": "c794e1fd91712d4f021ab40c8d013d0960d4a65e9731c131de9ed0b83c148468",
+    "outputs/segmentation_alignment/P02/20231124_1346/conditioning/20231124_1346/conditioned_pose.parquet": "0a2719cf059151cfe7d7a53724ac57308e0ae123e15efa6223d9d63e88abe055",
+    "outputs/w1/20261016/20231124_1334/conditioning/20231124_1334/conditioned_pose.parquet": "15fa5e8b0f52334fe01100a134a4b3181be912f4cba8233ea76bdf8e64393b2c",
+    "outputs/w1/20261016/20231124_1355/conditioning/20231124_1355/conditioned_pose.parquet": "1724cec85f57b8c572232e449a0ad1e7f854bae32fc844c5f5d7c128a6287e15",
+    "scripts/reference_relative_assessment.py": "148176de5bee738d1347bbca258d697717bcf43a1208b14184e1df074035b062",
+    "src/taichi_motion/alignment/__init__.py": "7baa55aa3bb320564b66ed7346e7a8bac6509bd208638f5ee1081e1d20c5e435",
+    "src/taichi_motion/alignment/assessment.py": "6f306bbb9486451d422716400f9f9cafefb410f6b5c4e6beb866ef61ab55fd53",
+    "src/taichi_motion/alignment/baseline_experiment.py": "e1d7e9505a48b601dd11c660c97a998cb330c88ea735532d64c2dcc9adcd19b3",
+    "src/taichi_motion/alignment/baselines.py": "ccb8c57147dd9c96b77aa0c4ba9bdec3960906fd0e20c12efa4be4882a624f26",
+    "src/taichi_motion/alignment/deviation.py": "d658c7b789b1542727356f6bcbbfa98cfbbc19e35c2e0d6b47b4989842182545",
+    "src/taichi_motion/alignment/deviation_experiment.py": "7fa6ce65c00952e243f57466ad7feb4f8aaba82f0eee6c93b862e99cb6171b00",
+    "src/taichi_motion/alignment/evidence.py": "0c442b6e4c796d5df583808c9c41b8c4009b6beb895c17f1d262f456cb7ef8b2",
+    "src/taichi_motion/alignment/features.py": "33765ba2ed9e7476c740094a6d5cd346f374ae92ce5f8fe9ee1d8e10887e7fed",
+    "src/taichi_motion/alignment/reference_feedback.py": "b6b3c1454ecc0ea423d01e9d912d0b7980ed70b7a0d948bc288e1905bfe137e2",
+    "src/taichi_motion/alignment/reference_feedback_study.py": "3b7d024bec020d7031c173a785f941c5fc0a0eb59a7be651b3064a76cfcdb35a",
+    "src/taichi_motion/alignment/reference_scope.py": "b9e5b9ee0aabd2d441e946e23eb686803b1e91a5796eda7c9327cb4bd45073e0",
+    "src/taichi_motion/alignment/reference_scope_experiment.py": "47ba4d9106d7909e09b36237fbaaca4972d6aa23577709ecf9f72adfd5da0881",
+    "src/taichi_motion/alignment/segment_motion.py": "677e72d5da0f2dcf62fb435b3fab38c30acb28dde92f1c813876590e74e47862",
+    "src/taichi_motion/alignment/segment_motion_experiment.py": "66f7da42154947501a132765ab981889a2143d77fbed737ba60ad489d16fa8a8",
+    "src/taichi_motion/alignment/segment_motion_report.py": "1ab49a2bb525120f28eed96e522c9f590ea15e1c4cdc16a84bb84f34daf17bc4",
+    "src/taichi_motion/alignment/segmented_tcc.py": "f5e61c14d4d4097ed0d7f9f2854ba85e17e1900f63e71156c75e3627cee2a9a3",
+    "src/taichi_motion/alignment/segmented_tcc_experiment.py": "4486e3f9e5f914c101e1968f752467ea3e0a3e1f928b1d3c7d08e7512ff5d0b1",
+    "src/taichi_motion/alignment/study.py": "07dabaef7c6a6a02b4f04b625930c067f5f394abfbbe3844933463a6f3179049",
+    "src/taichi_motion/alignment/study_controls.py": "2c25134b6d87734d5f098820d9de299a4d582c4907e03ed10ece9bd56fde0440",
+    "src/taichi_motion/alignment/study_metrics.py": "8fadfa8fb30b38bb8e0e6548083dac0bb667629fd2429b413a55d497ce8c66a8",
+    "src/taichi_motion/alignment/tcc.py": "fa4af82d93509b8caaeb7dd16e776e07c77546f41df52c989f6500404ab8c395",
+    "src/taichi_motion/alignment/tcc_checkpoint.py": "097d1b0ddf3f7fce1fb5921f0f8293dbb4ae8624c3f3722ffc9369f38c5263a2",
+    "src/taichi_motion/alignment/tcc_experiment.py": "7dbd659ff86372d7f3c479caf038cd46190f8a68f7e490a26552cb7392cc1251",
+    "src/taichi_motion/analysis/motion_features.py": "f6156727f6b77fd9dfb9fbce524e24ce7f99c5a6b1cae10ce8fd45ae7fb4fc81"
+  }
+}

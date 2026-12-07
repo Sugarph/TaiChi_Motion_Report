@@ -1,0 +1,27 @@
+{
+  "protocol": "P02 screening before pose extraction and method scores",
+  "unix_seconds": 1792536835.1447687,
+  "development_marker_sha256": "addd0e03710e86e714574ca4b4e2916154c34580c999e44cab972700478e260d",
+  "contact_sheet": "reports/professor_rgb_intake/20261016/contact_sheet_2.jpg",
+  "contact_sheet_sha256": "f602fa8b153c18172ea71c0d2c701a3633fcef7769f485ac7ebda11688219b72",
+  "recordings": [
+    "20231124_1340",
+    "20231124_1346"
+  ],
+  "observations": [
+    "Each sampled image shows one centrally framed full-body performer in the same room/camera framing",
+    "Opening samples show standing posture; ending samples show standing/side-on posture",
+    "Intermediate samples show ongoing movement; no obvious severe truncation or occlusion in these sparse samples"
+  ],
+  "decision": "eligible for full-recording structural transfer comparison, pending extraction/support checks",
+  "crop": "none; complete native domains retained",
+  "unmatched_regions": "possible natural waiting at starts/ends; no inferred exact shared activity bounds and no truth labels",
+  "limitations": [
+    "Five samples per clip are not a full movement-correspondence annotation",
+    "Cannot establish identical complete form, skill correctness, performer independence or teacher/query role from this screen"
+  ],
+  "raw_sha256": {
+    "20231124_1340": "6312ce67ddcab0da8dea3151f305cd1d11eb78df9ed4ccb7c5bddfa521db2231",
+    "20231124_1346": "bbfd580ad20f2046c5c72936fccc71d8ad2dfcb3e279b91734213910ec8f8b0a"
+  }
+}

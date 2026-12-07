@@ -1,0 +1,114 @@
+reports/**/*.md text eol=lf
+reports/**/*.csv text eol=lf
+reports/**/*.json text eol=lf
+# These immutable preview JSON hashes were recorded from CRLF bytes.
+reports/preview_manifests/**/calibration_calibration.json text eol=crlf
+reports/preview_manifests/**/topic_metadata_topic_metadata.json text eol=crlf
+reports/preview_manifests/**/diagnostics_diagnostics.json text eol=crlf
+
+# Frozen UMONS pilot source bytes are referenced by the run provenance.
+scripts/umons_pilot_*.py -text
+scripts/umons_pilot_config.json -text
+
+# Follow-up source bytes are recorded in experiment provenance.
+scripts/umons_followup_*.py -text
+scripts/umons_followup_config.json -text
+
+# Overnight scientific sources/protocol retain their pre-training hash bytes.
+scripts/umons_robustness_*.py -text
+scripts/umons_robustness_config.json -text
+docs/ai_segmentation_overnight_protocol.md -text
+
+# W3/W4 handoff manifests identify exact delivered bytes across platforms.
+reports/stage_correspondence_review/w3_handoff_20261016_en/** -text whitespace=cr-at-eol
+reports/stage_correspondence_review/w4_case_check_20261016_en/** -text whitespace=cr-at-eol
+reports/stage_correspondence_review/handoff_20261016/inputs/reports/w1_w2/20261015/wrist_trace.csv -text
+reports/stage_correspondence_review/handoff_20261016/inputs/reports/w1_w2/20261015/provenance.json -text
+
+# Segmentation/alignment packets contain exact-byte artifact hashes.
+reports/segmentation_alignment/** -text whitespace=cr-at-eol
+
+# Feedback evidence also records exact execution-time artifact bytes.
+reports/reference_feedback/** -text whitespace=cr-at-eol
+
+# A0 delivery manifests preserve exact review-file bytes.
+reports/local_assessment_review/20261029_A0/** -text whitespace=cr-at-eol
+
+# Human-review snapshots and evidence preserve their recorded byte hashes.
+reports/local_assessment_review/20261029_Kritsanapon/** -text whitespace=cr-at-eol
+
+# A1 diagnostic provenance identifies the executed source bytes.
+scripts/diagnose_assessment_withholding.py text eol=lf
+
+# Local-assessment protocol pins execution bytes before reserved scoring.
+scripts/local_assessment_controls.py -text whitespace=cr-at-eol
+scripts/local_assessment_experiment.py -text whitespace=cr-at-eol
+src/taichi_motion/alignment/local_feedback.py -text whitespace=cr-at-eol
+
+# Assessment probe provenance pins these LF execution/protocol bytes.
+scripts/probe_local_assessment.py text eol=lf
+scripts/resume_assessment_probe.py text eol=lf
+scripts/report_assessment_probe.py text eol=lf
+docs/weeks/2026-11-06_assessment-s3/assessment_probe_protocol.md text eol=lf
+
+# Earlier assessment provenance hashed these unchanged Windows source bytes.
+src/taichi_motion/alignment/baselines.py text eol=crlf
+src/taichi_motion/alignment/baseline_experiment.py text eol=crlf
+src/taichi_motion/alignment/deviation.py text eol=crlf
+src/taichi_motion/alignment/deviation_experiment.py text eol=crlf
+src/taichi_motion/alignment/evidence.py text eol=crlf
+src/taichi_motion/alignment/features.py text eol=crlf
+src/taichi_motion/alignment/reference_scope.py text eol=crlf
+src/taichi_motion/alignment/reference_scope_experiment.py text eol=crlf
+src/taichi_motion/alignment/segmented_tcc.py text eol=crlf
+src/taichi_motion/alignment/segmented_tcc_experiment.py text eol=crlf
+src/taichi_motion/alignment/segment_motion.py text eol=crlf
+src/taichi_motion/alignment/segment_motion_experiment.py text eol=crlf
+src/taichi_motion/alignment/segment_motion_report.py text eol=crlf
+src/taichi_motion/alignment/tcc_experiment.py text eol=crlf
+src/taichi_motion/alignment/__init__.py text eol=crlf
+src/taichi_motion/analysis/motion_features.py text eol=crlf
+
+# Sustained-event protocol/source hashes retain execution bytes.
+scripts/sustained_assessment.py text eol=lf
+scripts/summarize_sustained_assessment.py text eol=lf
+docs/weeks/2026-11-06_assessment-s3/freeze_plan.md text eol=lf
+
+# Continuity audit records these execution bytes.
+scripts/continuity_audit.py text eol=lf
+scripts/continuity_impact.py text eol=lf
+docs/weeks/2026-11-06_assessment-s3/continuity_audit_plan.md text eol=lf
+
+# Source-validity checkpoint preserves execution and evidence bytes.
+scripts/source_validity.py text eol=lf
+scripts/check_source_preprocessing.py text eol=lf
+tests/test_source_validity.py text eol=lf
+docs/weeks/2026-11-06_assessment-s3/source_validity_plan.md text eol=lf
+src/taichi_motion/motion/normalization.py text eol=crlf
+reports/source_validity/** -text whitespace=cr-at-eol
+
+# Qualified current-packet exporter and browser evidence use LF bytes.
+scripts/export_source_validity.py text eol=lf
+tests/test_source_validity_export.py text eol=lf
+tools/matching_review/*.js text eol=lf
+tools/matching_review/*.html text eol=lf
+tools/matching_review/*.py text eol=lf
+
+# S3 handoff reproducibility script bytes.
+scripts/export_s3_energy_handoff.py text eol=lf
+
+# Freeze-readiness verifier hashes its execution source.
+scripts/verify_assessment_freeze.py text eol=lf
+scripts/build_freeze_presentation_assets.py text eol=lf
+reports/assessment_freeze/**/*.svg text eol=lf
+
+# Feedback text packet and implementation manifests pin LF execution bytes.
+reports/feedback_text/** text eol=lf
+scripts/export_feedback_text.py text eol=lf
+scripts/verify_feedback_text.py text eol=lf
+scripts/prepare_feedback_review.py text eol=lf
+src/taichi_motion/alignment/feedback_text.py text eol=lf
+tests/test_feedback_text*.py text eol=lf
+tests/fixtures/feedback_text_v1.json text eol=lf
+tools/feedback_review/** text eol=lf
+docs/weeks/2026-11-13_feedback/feedback_spec.md text eol=lf

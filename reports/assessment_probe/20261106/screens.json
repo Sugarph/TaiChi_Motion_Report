@@ -1,0 +1,55 @@
+{
+  "reporting": [
+    {
+      "mapping_family": "known",
+      "criteria": {
+        "recall": false,
+        "recovery": true,
+        "false_time": true,
+        "negative_false": true,
+        "outlier": true,
+        "recall_gain": true,
+        "false_rate_increase": true,
+        "extra": true
+      },
+      "passed": false
+    },
+    {
+      "mapping_family": "estimated",
+      "criteria": {
+        "recall": false,
+        "recovery": true,
+        "false_time": true,
+        "negative_false": true,
+        "outlier": true,
+        "recall_gain": true,
+        "false_rate_increase": true,
+        "extra": true
+      },
+      "passed": false
+    }
+  ],
+  "perturbation_guard": [
+    {
+      "window": 1.0,
+      "plain_wrong_false_seconds": 908.2000000000005,
+      "guarded_wrong_false_seconds": 17.39999999999999,
+      "false_time_reduction": 0.980841224399912,
+      "plain_correct_recovered_seconds": 35.15,
+      "guarded_correct_recovered_seconds": 2.4000000000000004,
+      "correct_recovery_retention": 0.06827880512091039,
+      "passed": false
+    },
+    {
+      "window": 2.0,
+      "plain_wrong_false_seconds": 417.1999999999999,
+      "guarded_wrong_false_seconds": 7.6000000000000085,
+      "false_time_reduction": 0.9817833173537871,
+      "plain_correct_recovered_seconds": 28.150000000000006,
+      "guarded_correct_recovered_seconds": 3.200000000000003,
+      "correct_recovery_retention": 0.113676731793961,
+      "passed": false
+    }
+  ],
+  "interpretation": "engineering screens only; no automatic promotion or real accuracy claim"
+}

@@ -1,0 +1,8 @@
+metric,value,numerator,denominator,formula,source,scope
+qualified_real_component_seconds,163.9999999999999,163.9999999999999,,original - cut - unknown - fragmented,reports/source_validity/20261106/summary.csv,"Confirmed cuts,2s,fixed saved maps; not accuracy"
+qualified_real_episodes,115.0,115.0,,count surviving contiguous episodes,reports/source_validity/20261106/summary.csv,Real candidate output; not confirmed errors
+real_output_removed_component_seconds,3.200000000000017,3.200000000000017,,2.8 cut +0.4 unknown,reports/source_validity/20261106/summary.csv,No estimate of total causal damage
+known_clock_sustained_recall_percent,66.66666666666667,24.0,36.0,100 * matched / sustained truth events,reports/sustained_assessment/20261106/summary.csv,"New window controls,2s,target; not same matrix as October68.1%"
+known_clock_native_recovery_percent,52.682926829268304,43.2,81.99999999999999,100 * same-sign overlap / native true duration,reports/sustained_assessment/20261106/summary.csv,Native duration denominator unchanged by sustained definition
+wrong_clock_false_component_seconds,37.59999999999998,37.59999999999998,529.5999999999999,sum reported duration on unchanged negative controls,reports/sustained_assessment/20261106/summary.csv,"Supplied+0.5s clock,2s; not real-world error rate"
+wrong_clock_false_episodes,36.0,36.0,,count on unchanged negative controls,reports/sustained_assessment/20261106/summary.csv,"Supplied+0.5s clock,2s"

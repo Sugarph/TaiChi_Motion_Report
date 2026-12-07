@@ -1,0 +1,9 @@
+scenario,recording,pose_cut_dependency_frames,derivative_cut_dependency_frames,note
+confirmed,20231124_1334,56,70,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+confirmed,20231124_1355,0,0,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+confirmed,20231124_1340,40,50,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+confirmed,20231124_1346,0,0,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+expanded,20231124_1334,56,70,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+expanded,20231124_1355,24,30,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+expanded,20231124_1340,40,50,"Conservative native support; derivative counts only local dependency, not all S3 changes"
+expanded,20231124_1346,0,0,"Conservative native support; derivative counts only local dependency, not all S3 changes"

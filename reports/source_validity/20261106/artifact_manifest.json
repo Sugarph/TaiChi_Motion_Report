@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "reports/source_validity/20261106/center_validity.csv": "1ddf4c6b76963ff5680fd365d68c54567f401336fe00b0020d99fa601dbea998",
+    "reports/source_validity/20261106/complete.json": "b8804da4e8024ac71e3b030fabe96c44df9203742ab066d8b0fa5ea532338bdf",
+    "reports/source_validity/20261106/component_impact.csv": "5b68db4ad1cbdf765e6c72f68d2932f9b3cc1232dbee473e2d8ed7ed03c49719",
+    "reports/source_validity/20261106/native_dependency.csv": "ccc582e05dc220ec9b249e8ff182e767fc6ee1ccea48b52dbdb254f6c19c5d45",
+    "reports/source_validity/20261106/native_input_summary.csv": "67f73cc968c3c8e22db40753797d1234fa2c4789c70b5587d04d10583b43807c",
+    "reports/source_validity/20261106/preprocessing_replay.csv": "797648d0d12db4b4f507fbb144c992e5dba503c27bd0489581c030b0b64ca4a1",
+    "reports/source_validity/20261106/preprocessing_verification.json": "48cd4e49890e91e73609cadba4bae7d3e5becf2a4c3df935a563c2f17b9a0c19",
+    "reports/source_validity/20261106/protocol.json": "169765de534e83bd15563d334443284ada28d1315cebb52b13394be85d12cc52",
+    "reports/source_validity/20261106/README.md": "6c839de2ea1b81aad3559b1245986e4add7832926aab5af77f20f85d64926434",
+    "reports/source_validity/20261106/retained_episodes.csv": "3adab5fc8b0a3d664d7eb59bc1de3e73c621619b18e8adfd9406903c028e9160",
+    "reports/source_validity/20261106/review_case_impact.csv": "61bbab858073b5af979f17ca01d20e3f88111c5197587d7df94c3625c02426fd",
+    "reports/source_validity/20261106/summary.csv": "1f3261b046f3767c358c2b68b4c10926906be69d52bed05f4ed8c4c6391c808f",
+    "reports/source_validity/20261106/validation.json": "5a75734c9d79414557ce7cd4c5a2132104a6d38298efe636af92f8c60321e90e",
+    "scripts/source_validity.py": "a27e6e2c3aca712059525180f84db598a15e34bf097ed64c6ba6a6b70eba8650",
+    "scripts/check_source_preprocessing.py": "36bbcf693d01e7dd9d557ea5940be82e5514aa914d9ea7ac8c911427d4272d20",
+    "tests/test_source_validity.py": "fb3c79a5a9360e201a11bfbe99c4a57dd8aa457c0177111388f3145183af0c53",
+    "docs/weeks/2026-11-06_assessment-s3/source_validity_plan.md": "ab57e82c900888c1c038436e81f6f9b1a22581b6e4daad84b1128943d1a94e49"
+  }
+}

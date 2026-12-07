@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-08",
+  "purpose": "Assessment-only material; S3 presentation delegated to collaborator; script deferred",
+  "previous_revision": "22b13c9",
+  "historical_manifests": "Preserved; earlier script and README hashes refer to recorded historical revisions",
+  "sha256": {
+    "docs/weeks/2026-11-06_assessment-s3/presentation_material_2026-11-11.md": "e8a1d5421ebfac2c1d4b8126bedefbe00aa8102bb6dd529c0ca1a6b706cc8f37",
+    "docs/CURRENT.md": "49f7bee6dbbf40dad673c845c33e03fae2c47559b5eabcd0e7e857d21d235e65",
+    "docs/weeks/2026-11-06_assessment-s3/README.md": "ac924ee6ec98b47573c978ddaac00260b4202cc084b4c7f9aa4ff6c0091c1faf",
+    "reports/assessment_freeze/20261107/README.md": "6bd6f434801594d3e2fe062a6e9943e6ffd01e0ac7ef7037a4aeca2442ad11e6"
+  },
+  "validation": {
+    "slide_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "local_links": "passed",
+    "script_removed": true,
+    "numerical_artifacts_changed": false,
+    "canva_edited": false
+  }
+}

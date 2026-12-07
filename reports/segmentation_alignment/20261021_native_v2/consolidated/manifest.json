@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "case": "20231124_1334_identity_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_missing_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_noise_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_noise_20261017",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_noise_20261018",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_nonuniform_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_padding_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1334_slower_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_identity_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_missing_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_noise_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_noise_20261017",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_noise_20261018",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_nonuniform_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_padding_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "20231124_1355_slower_20261016",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "old_native",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "P01_real",
+      "cells": 198,
+      "verified_cells": 198
+    },
+    {
+      "case": "P02_reserved",
+      "cells": 198,
+      "verified_cells": 198
+    }
+  ],
+  "total_local_maps": 3762,
+  "primary_real_maps": 324,
+  "primary_base_control_maps": 1296,
+  "additional_noise_maps": 432,
+  "ablations_local_maps": 1710,
+  "legacy_global_maps": 152,
+  "aggregation": "seed mean within direction, direction mean within source/family, six-family mean within source, equal source mean; no frame or seed independence claim",
+  "input_hashes": {
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_identity_20261016\\cells.csv": "cf789cae3458fabccb5340824d52dfc42f95d00ff7e56b98352e870d130da170",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_missing_20261016\\cells.csv": "10175f8ae008538f8e0d267ca5825a65cf46c760533e00ad2c18b212e2b4b9d9",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_noise_20261016\\cells.csv": "e0aa36670abf11179491abcfca5dd4747b8eb0b4973f7e77762ec11b7110c292",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_noise_20261017\\cells.csv": "4986b27fdf33ec19ec6795066a05d46bdb16cb38074389d9037a336be8592c2e",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_noise_20261018\\cells.csv": "c5b8348be9c93610374580586dc76ceadb82a0c2ae21285a32ccd3923a18d06a",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_nonuniform_20261016\\cells.csv": "40ffdb2e32f08155397f0147929c7138111b7690f4287e1a66d2d41bca12e07a",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_padding_20261016\\cells.csv": "9f40f5c6d6cea637248df7d6ea81a1653fc80906edc6bc50a06e3728d34476ba",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1334_slower_20261016\\cells.csv": "a0d915e1103a853b40e3492563b8eb72449dc344ef583b341aba35cfc28833ea",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_identity_20261016\\cells.csv": "aa126f2a519534fd2ea9c19b9d05d1389077910b47405a50a2a0ae0b46c36f4c",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_missing_20261016\\cells.csv": "86dab44cf95dcacf53b34c89ec21351a88fc5e1871bdbc539074d7173970b656",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_noise_20261016\\cells.csv": "764b0c3f62ccb961b0c7b19c956bdb1c40cf2f835c75546a38d459b9d3f7a904",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_noise_20261017\\cells.csv": "55deb5e76cc11243fbff2b59c0661d1c119d2b3ca473e932337e0e1fc1e809b3",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_noise_20261018\\cells.csv": "79bac7dd934a6752b06d59ef8c42234d989e6e713afad8b8040c4d982121323e",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_nonuniform_20261016\\cells.csv": "d23f19a38fe410a4f9a6232cbac34782480350301bc2553c3c6f308e462c1fc6",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_padding_20261016\\cells.csv": "4352d93820a19b676a73ddee6206c02bc34e2eb79af019fe60685af35c9245af",
+    "reports\\segmentation_alignment\\20261021_native_v2\\20231124_1355_slower_20261016\\cells.csv": "ddc62455db9f2139b6e9e3603b94af76e617b964bc22946eb76f8db15cfe01f6",
+    "reports\\segmentation_alignment\\20261021_native_v2\\old_native\\cells.csv": "44db4c8309c1ecee5f9fdb7d0c0c69c99a805e1f12532852695621f38e1be89a",
+    "reports\\segmentation_alignment\\20261021_native_v2\\P01_real\\cells.csv": "bd8b3244b334f0c929509c48575a56ebd3c23663677f40bb59abf7c45f925c3c",
+    "reports\\segmentation_alignment\\20261021_native_v2\\P02_reserved\\cells.csv": "a9e2ac23ce28db79e653e09c5f88cdc461dafc064ba839336aa569f24471d69e"
+  },
+  "script_sha256": "e00aa3a8df04a7805e6963ee337283c29bd9c396828f505cf5ae453950271679",
+  "artifact_hashes": {
+    "all_cells.csv": "5a844b3867761c80365ec47415d3aab3f0cfa9f0e99bd3dc812f877f8f95e8ba",
+    "mechanism_ablations.csv": "cf414761a274d2229998882952f3bac45da9c22b03f522ef784c92ace6a5b57f",
+    "noise_realizations.csv": "1d9a7f9deb76941b5f3f4c631dfaa1af7e48f197dc830657852d2c39ee3d3c01",
+    "P01_mapping_curves.png": "0d6d09b75840ba065fc1c0d1e195ab16c0fa598ea7634277adcd55486d54395f",
+    "P01_map_change.png": "04444797683b0d1593b9e9a40022c212796146b08ed48e6ae8c59b0f9c60c7b7",
+    "paired_timing_delta.png": "d72ab4d8adda021e58cc55a2464f70195efb634b821a53a336117ee83389cb3f",
+    "runtime.csv": "a2532d571182cfbd8860076220252bec800f0ceac97ccf41151614aa7ace2e91",
+    "scope_ambiguity.png": "2c57f9e2e2341176e882380bf08b8af4785613dac09e74b191bf0c3b71273950",
+    "scope_ambiguity_real.csv": "f8346446ef3e0ce2160a78bf31dd16cb6c54e561577c008a682784d4a7adb625",
+    "table_A_segments.csv": "8f66736476384244304b3d9faaeb0781194058eff299f5ea418b67892df9a2ca",
+    "table_B_source.csv": "b43e580476c3dae8da589c85fa5c25e458e941d90d30f4e935ed836fb46a2a88",
+    "table_B_source_family.csv": "fbc6747b08695ee181613f847110879226934edebfb07248bdf5f0b5fe3ba67c",
+    "table_B_timing_matrix.csv": "97a6aaed25f61ed2c577028695346f2546aa9b16b743641a497ac367ae8d639c",
+    "table_C_real_pairs.csv": "2bfb1633c190a98e999fc61a8fdd3898ff408cd823d7766ca91ded6951d398d9",
+    "timing_mae.png": "f93b768485bc2709d8cb12e548876d5636a6caca4d56183718043ae39f6fdffc"
+  }
+}

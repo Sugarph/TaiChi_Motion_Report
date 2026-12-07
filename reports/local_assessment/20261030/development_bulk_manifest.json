@@ -1,0 +1,462 @@
+[
+  {
+    "case_id": "development_20231124_1334_0.25_elbow_2_negative",
+    "files": {
+      "control.json": "8b411f87f7a6bddfc240bdb1560c988e24921883ef9abee1b1cc4d577c8beeb6",
+      "diagnostics.json": "0a535758ef6a747d9779b523bcae6d64a8046e4668b78c14af966f6d457c5956",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "fa4a7da7df7f93234d525d7e99c67316785fb5200b4714f99846e3d3228c98c3",
+      "reports_before_support_fix.json": "9f8770eaefcd4712a1bd5b80de40dece5dfbab163f903fb5b6090298d18d50f3"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_elbow_2_positive",
+    "files": {
+      "control.json": "dbc9215c49dbfec04e760ff69f24963ef7284febc46f27054f553007839803c7",
+      "diagnostics.json": "4c328a3085b5b96a95a432e4f79a76baa9a415254d4e83f398f4d3aa99e30ce1",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "78fc1cd6c9f184aaa7f65375dcc5105b872669d8fae3a5f07bc15d2139bad2f0",
+      "reports_before_support_fix.json": "053bbc1c1109971932cd7a10613efe2946c122f81ea51b49329b90c4d9e91bfb"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_elbow_4_negative",
+    "files": {
+      "control.json": "3df8bcce6a028a5b807c5a0a22af091df6044fa75deb1f533175bbfd5ed695a4",
+      "diagnostics.json": "700d225c6270b85cfbb6cf76abf1d37d5f21f1a06af8d6781dda7655a794541d",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "a32eb4d8a0719692e219427a1ac2f4f8a547d58defedf1858b0d057c3390bad7",
+      "reports_before_support_fix.json": "5558f116a674c933f0db1365d213861c6fe25f201be2cde721fc162b2224bb1c"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_elbow_4_positive",
+    "files": {
+      "control.json": "7da9b00f03825fff9a31960e2b32c42bd35cf4f7c132778184843097fa41e3b6",
+      "diagnostics.json": "1d38f185147bc760ab3e2da719c639d7c807fd1f230744cdca7f774b919334a4",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "5e185a83208b6e5c5c8fbe00b8b69b158d51bf6caab0315b258f80fb47ff78fe",
+      "reports_before_support_fix.json": "94b2dfe4f250d69103885698d746b2496898d943796346c36b57f53d09b7c630"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_elbow_6_negative",
+    "files": {
+      "control.json": "be810f2c249f3520b3023c9bf17785da8464c462877eecf5896d23350574ea03",
+      "diagnostics.json": "5d7e5bb7fe7a3f61caa4ddfbe26bb10ec5c0180892243deacb9ac7f9e3db379c",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "a36fda196275e68c772ce7f5dd3b1986bc7fec15e81183b8fdb7528183036050",
+      "reports_before_support_fix.json": "bd4b4a832ed125f7b7803c6c9ef671f7f469c562a6e2e8f22a83d606f88e8b4a"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_elbow_6_positive",
+    "files": {
+      "control.json": "5e653f6e3ded05d470729256eff01f50368c455a2d4a875c02067e9dd5c12ed2",
+      "diagnostics.json": "00bf8c6eb2574501170a9a2468777375a60d09b8c3ff75cb5a14deda030e9f7f",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "e0f997e2a225de2185ad5487daf9703dde5def8b334120558bfd88a09517fcdb",
+      "reports_before_support_fix.json": "19108c767e7178e49e5856cd1b91be8599cd3f86f8a6cc75ddfebae875871b3a"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrist_y_2_negative",
+    "files": {
+      "control.json": "4e7cbce5b806716cf5662faa2be0da3d2629ae72e7495fce22250d1b2f870c3a",
+      "diagnostics.json": "a8e8a575d001d9d58968c657e9e54c9a19d70bb7ba3a710d0b03bbe46ed34473",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "48ab895efd55858623e3d41f417aad53193b03735ab62c9db62808195b33196e",
+      "reports_before_support_fix.json": "c57e7d9089fe7ace1ca45ad62a66e83d9cb33474d68e3e93ff668608bb3f9c18"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrist_y_2_positive",
+    "files": {
+      "control.json": "910f59419cc60316174dc65bc0ffca0c6858028cc531c78c5c5674d9d1cff81f",
+      "diagnostics.json": "ab933645dd7e42cbc9c016a8ea88f2015967d0744668cf4ea324cc357c7590ad",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "2d9c7ed325777a70b4dc467f74c9588b51ecbea1766be69f407cab2c362b9e98",
+      "reports_before_support_fix.json": "4462ec588a81d1a02982a19f2722e9f28361add3ef8b3adeaf3b79dc8ca1c3e7"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrist_y_4_negative",
+    "files": {
+      "control.json": "44184184bd041e294e12ee6d9d976e39de089c45f5b77895e028c41959765cf5",
+      "diagnostics.json": "bc7a36ea85eaa239245d376bdd87874bf6acc1b615f89122e038f21bba48d93a",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "b59e743a35e5852bf5bdce13f80ba945fe3837a29ed2be322086b65351e6b30f",
+      "reports_before_support_fix.json": "3439500513170c183f9f3bccc19a95184457049e3611ddb1c57f9ecf862f639c"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrist_y_4_positive",
+    "files": {
+      "control.json": "4e226f4be98df2dc32f792e837f8868e89b06200d885eda9949c47456c43ccae",
+      "diagnostics.json": "5b393c08dbbd40e59b455a9909480eddd933486aecb52e2c401509f51ed80c2e",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "1b9473aaccfd0af1b6b26a9e33b3a46062c5ad3987c7033f0930cabf0bc32b8b",
+      "reports_before_support_fix.json": "ed26a224e88713f07a0bf26e6a2d92bc6ec135713d08dbe4477854e85d83a122"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrist_y_6_negative",
+    "files": {
+      "control.json": "9007c162c4c7f5be40278832165ec3f14201afcc22a10868d9fcf335e6241da4",
+      "diagnostics.json": "043949ebe20bd0acb8c7b12124ee183fd05db6947ff7ebb91a63613dc2bb4c4b",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "a60ec4b401c4b14997a4df5ae5125d1b9ba9bdb7572006794c82756c6da0bb15",
+      "reports_before_support_fix.json": "c4c8cd18e3da824ab46ff584038317116a4cfc63d48a9d0b3a4c382c0e9fc2e8"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrist_y_6_positive",
+    "files": {
+      "control.json": "7d29b330bddffbefbe30684943e8d376acce5df899e1e2c5c33dd2e6a99b919f",
+      "diagnostics.json": "7bbd45b0cb9a975e063b4b6feaaf32b8e0a620ba4656b541cba49ab3308efb41",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "a3ea4f85a70da8b11257641cb12775b41402e9b3aced04dbe25a30409548f2e8",
+      "reports_before_support_fix.json": "d40035a8ced3cc5e70e7cd00b3a85488aa11bbcaf49cc177d5decbeacc446f8d"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_opposing_elbow",
+    "files": {
+      "control.json": "4a9d40a531d6137a661b87abf3295dfa2bbe65f354edfd05465e416ddf437cf2",
+      "diagnostics.json": "5eedc0d2a6efa1b3cfd2eabf8473c1451203bbfe4875760770aa15918a9893f4",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "922c63deabf194dbdd9dc59d196fdbfe899ee76014d5d979f9f522a9baf16781",
+      "reports_before_support_fix.json": "0d4c63280e46d638580604a8ec060cd67278e86c038e770e893542a18b32fbdf"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_missing_before",
+    "files": {
+      "control.json": "64d3e3800acfe7f5d55673adbc46a2778977f6af74d8388338cc6bcb389ba5fa",
+      "diagnostics.json": "0882da6e0ce4509d64f751707c26f6b59b03446013929c9aaff2f89766ac0899",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "7cb13557c97a07abf21959e5ce6ad180503f9f107d254a3e593c87d7d333fe0a",
+      "reports_before_support_fix.json": "0ed34a1753661fd4c2c1bd562173adccc477486d54d2c1eebfad61dfe5b1ce45"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_missing_during",
+    "files": {
+      "control.json": "459eafe72666c24d13911831d90ce3467cfad647f6beada86e664e271b8f142d",
+      "diagnostics.json": "f0603dfecb590f20d9267687edd636154f770ff05f499e0988c15aed0992e047",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "b5b17b88c7532d0980c0bfaaa83b9e7c5512904321017413a656811698077af7",
+      "reports_before_support_fix.json": "92908833805420d1bae46124e9d1628358f98a35c4d5fca88b09b0f47bab7de7"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_missing_after",
+    "files": {
+      "control.json": "f6983fcfdd5e067d7578e6976966862821307d9252a793916862edd45bb59dc3",
+      "diagnostics.json": "b3626518c52602adf4988df2933882b137d2beaf9e8512b73f8e87f2b8d613ce",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "863a59b7154dc5c6e91a3580880cffc76b78a6bb85e92fbe906d626fb4772181",
+      "reports_before_support_fix.json": "07818dfcde736917fd4f998bf5042fe20a2bc7d85d059b236c411f1836be1e9f"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_boundary_elbow",
+    "files": {
+      "control.json": "28dee03621de6a6ef9d9bd07835560f71c4c7bd2aaef74fb1735438f75670371",
+      "diagnostics.json": "c8a67fb4adca1a922940bd8daeda9ede502fc1d9eb8f7ae1141a265e069d1d67",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "4df239eaeca4fa5996612756be2470657507ae9028f4174569aa41ffc4085c56",
+      "reports_before_support_fix.json": "ad35a090bc034cbad54348aad6199dd57e61fc8654d059c66a0b2535968b907a"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_backward_join",
+    "files": {
+      "control.json": "ef994498ce9fa0fb0b32f10a0c79e73b67e72f0b645d4671b284ab6b9934585e",
+      "diagnostics.json": "b6c661b3d3b08b58d728912fb153077c1c9e6af90e9515687cd562be8b321507",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "17fc21fffc1fe7e0303016ce35f7fc998d56016f9743c924b6e438735fc03ae5",
+      "reports_before_support_fix.json": "88ba1c4be5976e9b25b0e7e7c4f9093fff7e3a77eba0e8d5ea416f95d1c5998c"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_identity",
+    "files": {
+      "control.json": "2fbfe4f01414e3032534e7a50975b132cc663c5b80213073da11b4c750527d90",
+      "diagnostics.json": "9f0909c1aa2069a76f13b45630ef1601e2216a12b232f0e42705f0c2c1ada754",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "2911fbb33bc20a3db7edfb205926268dc97526b0b8a92547058f8aa4bf673ab9",
+      "reports_before_support_fix.json": "db331919987487d806d76632a3882e2a1e0b20ed7937af916913d1ddbf4d1e25"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_timing_only",
+    "files": {
+      "control.json": "440afd02e79fba54999de8b33a98c65d57fb54a6b7d485f30b82a1b77c1b2609",
+      "diagnostics.json": "2900e4451760845db473fdca09f2b4dd2ad1d960b51119c3079b1edb6d129704",
+      "maps.npz": "dd5dd140a030d1c13c7b43775734a94344212c3fd8ad045d38ae2e21631c2fa0",
+      "reports.json": "696f66409ff07fee873dd82be93bf79e385b6cc49c35e334945b7287e59c9e37",
+      "reports_before_support_fix.json": "f01c76e883f2e3f3d15d2a47807b4e3bb1307ed12f1f957540b2ff549aa366ba"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_wrong_map",
+    "files": {
+      "control.json": "506fd9805c13a393df753b700326985974010373cdb925103b7c6ee3630d5a07",
+      "diagnostics.json": "9e4a96903bd3b88015b2212bcda33eca923d3d320a41854b2c12d57692ec215c",
+      "maps.npz": "e9e8b1372300ebc0401504e228b503482a6bae2fd925c4f6a30c4e8ac1b32cb9",
+      "reports.json": "b457e59455bbb5c7e6dc1e0d546def7febf03d08745ce0dc3f67cdc66a2be821",
+      "reports_before_support_fix.json": "655152f96be55d9e8251926a8a5dedbf1c280e70946b9be4f4aad88a792d2a33"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_outlier_0.2",
+    "files": {
+      "control.json": "d2687569191b9a793155e31dbefd8fe8902ceb8facb0aa96cd3bc1991c5ad0cb",
+      "diagnostics.json": "a299f24c49e316eaf062e656a6bf29a83a70f23e94e3b621150cec9603fc6a25",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "0d4350a3d94d2ef71271ec965721f2ceec4f923fa20fc520108d68bb1f2b6402",
+      "reports_before_support_fix.json": "8f9846abb8d363f568452b3911ee420f72f3e6229ab08dac49523e9546ab0ee8"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.25_outlier_0.5",
+    "files": {
+      "control.json": "588310d7283425413b72c43e549ee64af36ef636c661db5e265780895cd5172b",
+      "diagnostics.json": "b263520614a4afa62d1953d165b57b49565c5fc98c838933acdd194958e2d898",
+      "maps.npz": "23a2097de18daea3629db2a9a05450fdc48ec19416f9fe79406d54871015b12a",
+      "reports.json": "1eed4080a9907046230bc625dba619f972fc408a81482dfd03b9c22b63b73be8",
+      "reports_before_support_fix.json": "807770dbc29c065fcb21ad2e965095fe08f1761ad0dba5156b6c3b6f44b78674"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_elbow_2_negative",
+    "files": {
+      "control.json": "8b411f87f7a6bddfc240bdb1560c988e24921883ef9abee1b1cc4d577c8beeb6",
+      "diagnostics.json": "5890bef127ec9e8cdf36e3947442b98fc707b522eb09090aa5866fc8d67ea749",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "35a4a2d8e55476b306b4750e58e2fa0b6676dd463db6cb49938d356cc8edd3fc",
+      "reports_before_support_fix.json": "5336369c4503f1a583164891e07da81274fe4306d9f7ae2f72a93e86d9075199"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_elbow_2_positive",
+    "files": {
+      "control.json": "dbc9215c49dbfec04e760ff69f24963ef7284febc46f27054f553007839803c7",
+      "diagnostics.json": "cd164f85c01192de308da5cd9aef9fda3e521f6a73b979c4b27ad035f5e87b2f",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "625a2e8924ad22c28163653cbc0a00f7530757eab3bd2a28a1501d5774d3d62f",
+      "reports_before_support_fix.json": "e83499af684692035d6f10be48c3861e52239bc27c9b09071d7a6459f930f2ff"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_elbow_4_negative",
+    "files": {
+      "control.json": "3df8bcce6a028a5b807c5a0a22af091df6044fa75deb1f533175bbfd5ed695a4",
+      "diagnostics.json": "564c882a23c9d6c1917455e6ec7e144fe8a8e952c2cd3fb3569bf07d6dfd64dd",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "1feba1e7d122df796077cc5c8db04a8f7617d505abcd1432dfb5e7be70e974c5",
+      "reports_before_support_fix.json": "19d1e0213e1bb9e4c0977c82e7b848e04f338fa59b08ce7abbb0d86075135530"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_elbow_4_positive",
+    "files": {
+      "control.json": "7da9b00f03825fff9a31960e2b32c42bd35cf4f7c132778184843097fa41e3b6",
+      "diagnostics.json": "80313ceda8bdb6fe8acfca7347657c922087d5312b10443f86faa4c4016ae011",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "6776a0791c0041d2b478a332463fa28a6006f856d3c55f458bc755fe755b3511",
+      "reports_before_support_fix.json": "04ea2b39a3258b55bb9660c3267553264d00c1ee1609d34f92a975b557bb9c55"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_elbow_6_negative",
+    "files": {
+      "control.json": "be810f2c249f3520b3023c9bf17785da8464c462877eecf5896d23350574ea03",
+      "diagnostics.json": "a79e8d1dad69041a18aa167d03bedb291cf4cdc96b411f5477ca33de3a49af7a",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "b1165025afbdba5dfe0a94db0c5109b589284a44fd9691b800b9ae2836455e65",
+      "reports_before_support_fix.json": "2cbb4c18699164b0f962468e15ddc4ed02cc4d66ce9e0957b98d8e040556061f"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_elbow_6_positive",
+    "files": {
+      "control.json": "5e653f6e3ded05d470729256eff01f50368c455a2d4a875c02067e9dd5c12ed2",
+      "diagnostics.json": "9a719f04880402ac527566188837e0975c87d00bc33616b514aeedca514b39ef",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "f494e34e28cd0b7b5600677bbdf121df808172826fd98c46dcddb99822801231",
+      "reports_before_support_fix.json": "4c932c9b16fd6fceb4d004c39eff05a12318f1b1f1992506252ba50349eeb2f6"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrist_y_2_negative",
+    "files": {
+      "control.json": "4e7cbce5b806716cf5662faa2be0da3d2629ae72e7495fce22250d1b2f870c3a",
+      "diagnostics.json": "6582001ac687445e360c457e2d679cf7c5dc45787dc0c20297741eefc5071737",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "9fb10c6d9429e87bee6add7ce4c161f22b1cb852c56aca544b83ab9e1d3e1a5f",
+      "reports_before_support_fix.json": "e1d58c962a421002e37f5c5b045db018272d8b425211c81f92457dd1cf929dac"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrist_y_2_positive",
+    "files": {
+      "control.json": "910f59419cc60316174dc65bc0ffca0c6858028cc531c78c5c5674d9d1cff81f",
+      "diagnostics.json": "5bc9b0a44687aa8826224121b420aa6fab0e8c43cf7abc6b72f1f7478c2c6323",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "44e24184114e842d9295dacb273ff2ab57065af53f001cbb8bc9e25140d77dcc",
+      "reports_before_support_fix.json": "bfa9277fefc37bb500fc590d87a9820cabaada95692aa53e570d11971f02e0dc"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrist_y_4_negative",
+    "files": {
+      "control.json": "44184184bd041e294e12ee6d9d976e39de089c45f5b77895e028c41959765cf5",
+      "diagnostics.json": "401d991fc0148ddd6be686481f6ac46120097f6757dd2f933809c02f8842a15c",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "399b2f6a3fd629c4635ff5c2b3950585530a3ce56047320e15cd4b57f588cb4c",
+      "reports_before_support_fix.json": "d636a5eb604012c9ec4cf391a6dd2f56d9f87252fe383b8670e752acfe40e1da"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrist_y_4_positive",
+    "files": {
+      "control.json": "4e226f4be98df2dc32f792e837f8868e89b06200d885eda9949c47456c43ccae",
+      "diagnostics.json": "7b30841a157449e298391804b3d723a3ef1e7c602cf030c42f3396fbd578b828",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "8220f7abe35d81a7d1c9e1edf9cff6894d7a316ff2a1e2669d65003b9c07b431",
+      "reports_before_support_fix.json": "98bebdff73970832a9bfa4e38c7cd1f3ad0fb8fa34bcc2723c553233eb540170"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrist_y_6_negative",
+    "files": {
+      "control.json": "9007c162c4c7f5be40278832165ec3f14201afcc22a10868d9fcf335e6241da4",
+      "diagnostics.json": "475554946740250a33e5cc3c466d6610cf15a1ff4d23781e0eae8488adaf4f43",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "16ee34284a34fc6c181cdc42828d741021f18d477513eb85e71acb57200d611d",
+      "reports_before_support_fix.json": "9c05cde2ee45240c6eaf3d4c2d1e2b757f8e104e60f427ffd86b3041059c1156"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrist_y_6_positive",
+    "files": {
+      "control.json": "7d29b330bddffbefbe30684943e8d376acce5df899e1e2c5c33dd2e6a99b919f",
+      "diagnostics.json": "002dc897c80e495c0cd5a68e3cbe19204d0f26c5da2ea3acd29ee39d035c5eb4",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "f2ed2782b5c80ef61b4ef8ff06cff41b26c5e097069ed630c9ec32ce231ef0c2",
+      "reports_before_support_fix.json": "7b7ef2139780d6dd3dd4568bb869364c863a4060df71eeea51b690d1cc90c485"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_opposing_elbow",
+    "files": {
+      "control.json": "4a9d40a531d6137a661b87abf3295dfa2bbe65f354edfd05465e416ddf437cf2",
+      "diagnostics.json": "441a2a74bacd933969a9d0dc6a0ab3c4f32595a021b5ba635a1fa97fbe0f02b9",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "eebadc6d06502485c6bde6e0c1ad0d95f3dc1c0ec88cd76c5994536a895b870f",
+      "reports_before_support_fix.json": "83aaae583234a380462c9d7312e8f7d5031a8b65b016a86da5b1c87fb004c739"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_missing_before",
+    "files": {
+      "control.json": "64d3e3800acfe7f5d55673adbc46a2778977f6af74d8388338cc6bcb389ba5fa",
+      "diagnostics.json": "ea32972a7d157bf59af0d1ebf9468247eb31790a092f110e1aa76cfaf847fb36",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "f306f7cb9c2b1f0b00f582456a11b247e0ee13538163cab82a04c30031351518",
+      "reports_before_support_fix.json": "1414e733b7ba5931a4f23c26d6d95160ebe6d5b676349516c6adffeb9e0f582e"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_missing_during",
+    "files": {
+      "control.json": "459eafe72666c24d13911831d90ce3467cfad647f6beada86e664e271b8f142d",
+      "diagnostics.json": "81b18707052fb49302cdcefbbee6840fd45b045cad357c307fc799f3460b00af",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "3b290cd9259a1200ab480040a2fb837f1c422f7a631a61bec2514b47f719d481",
+      "reports_before_support_fix.json": "30acff66fd955516af770bd82bd9a3a4aaec1a5a7b0b8b87c5981da4892e17ca"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_missing_after",
+    "files": {
+      "control.json": "f6983fcfdd5e067d7578e6976966862821307d9252a793916862edd45bb59dc3",
+      "diagnostics.json": "3c545e98175a7571750c23eed16880c677d1873ce4333bec98321b7d7974d1ea",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "f71b3dbef1b0d9c9331786a402e8139ba59bacbfbfe9e6599f335caa85d25cdc",
+      "reports_before_support_fix.json": "eb5a4b1246856e2714fb8a50bc76eeb43043ed5497558ddcc4b75dea3978d7bb"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_boundary_elbow",
+    "files": {
+      "control.json": "28dee03621de6a6ef9d9bd07835560f71c4c7bd2aaef74fb1735438f75670371",
+      "diagnostics.json": "106307b9ec4c557f1e82539072ed7c80a4f713bfc4fa9ca3551c228c56518a54",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "b6e18ed56190c120910c42724a8ab88631bfa90d39804ba2355529afc01672f0",
+      "reports_before_support_fix.json": "e7b0fcdfa21b93a648e7e0f026c4c2222dfffa6b9a13fce1254471deadd665ab"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_backward_join",
+    "files": {
+      "control.json": "ef994498ce9fa0fb0b32f10a0c79e73b67e72f0b645d4671b284ab6b9934585e",
+      "diagnostics.json": "7717f59fceefa71a1055a968f11aa1bea5a71e0f2a4836730a56f84b810c3ad4",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "cfd7a58d1ab38f7b0c7dcfa2b6cb5584af91db2aca389187dfae6e1b2ff120e3",
+      "reports_before_support_fix.json": "a9dfa805305e8ef4f43dead0c0a29d0339765adf25ba9dfa993bdf825c3398da"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_identity",
+    "files": {
+      "control.json": "2fbfe4f01414e3032534e7a50975b132cc663c5b80213073da11b4c750527d90",
+      "diagnostics.json": "9a28c2bc795f6d7e5cb7ccfae3a3401c6b780d4814d709a809279b86324d7641",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "5ccd346a11c06b70381d0384537cafe295e041e731f2828cdfaeb7c26a6b363b",
+      "reports_before_support_fix.json": "dcaeb1378e7105a1301fe8204d38c6ce81cf94480f0d7fc7f2c09aa6956267bb"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_timing_only",
+    "files": {
+      "control.json": "440afd02e79fba54999de8b33a98c65d57fb54a6b7d485f30b82a1b77c1b2609",
+      "diagnostics.json": "4cbc764d1eb47ba1a1478935535cf44c4e94e40ccdafa25a7be211607a01b252",
+      "maps.npz": "d7ba6b57680923ae2e0fb89cb05d187c2aded375da8896aa1842c97d0c672614",
+      "reports.json": "bbd95cad89e22f3efc15d0003f3d8aee73e9924c48dbfaab4fc1a7b9d745fcb7",
+      "reports_before_support_fix.json": "0a6b71b67fed792ab801ca7ac0a1c7e87bb8d2421ec51d7680fdaee28d4e691f"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_wrong_map",
+    "files": {
+      "control.json": "506fd9805c13a393df753b700326985974010373cdb925103b7c6ee3630d5a07",
+      "diagnostics.json": "51fed7d69ea238e326c5e991c649792acaebf78dc9732012947ab468a1813b33",
+      "maps.npz": "e9e8b1372300ebc0401504e228b503482a6bae2fd925c4f6a30c4e8ac1b32cb9",
+      "reports.json": "7dbd9ca1da6649cb1c2282dc06c0a881488663dc23c93c53a7251bfd9c41b581",
+      "reports_before_support_fix.json": "59931f7769e30bff879329fe7c3bbb190d6a0dd5d1bc8441c4069dbbd1493727"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_outlier_0.2",
+    "files": {
+      "control.json": "d2687569191b9a793155e31dbefd8fe8902ceb8facb0aa96cd3bc1991c5ad0cb",
+      "diagnostics.json": "e9a65f9aa46fde42abeff1bd4cd649bd41c056f1cf32a882bfcb2eebca09a287",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "f5ccb74ea627bc3b67f064e21a7fb91dbfa90d1a65d0188a311d1151fc5df7d6",
+      "reports_before_support_fix.json": "5abe29eec408f4d11a0e59e471bb1c9d2c4ce8f396c85c97e1e90675e6622d6d"
+    }
+  },
+  {
+    "case_id": "development_20231124_1334_0.65_outlier_0.5",
+    "files": {
+      "control.json": "588310d7283425413b72c43e549ee64af36ef636c661db5e265780895cd5172b",
+      "diagnostics.json": "f5dbf235b0cc00cce90510a32d44a527deb2f0d8280e8e492ce7f0bcbd117da5",
+      "maps.npz": "571a68f7811508f49de1dfd8c863ad47651c7976b23c1865d45d421af6959f4c",
+      "reports.json": "fb6edda1beaa2a74783f96843d188ea4b3a35341af5fe7b8283721d5139a4b54",
+      "reports_before_support_fix.json": "355550a93362b956ae408ab8e08ef6bfd2de23d3a6d6205ef64aa9539cae9860"
+    }
+  }
+]

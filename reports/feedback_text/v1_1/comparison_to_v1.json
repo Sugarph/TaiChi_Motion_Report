@@ -1,0 +1,15 @@
+{
+  "source_template": "1.0.0",
+  "revised_template": "1.1.0",
+  "same_input_hashes": true,
+  "exact_source_records_preserved": 380,
+  "exact_episode_messages_preserved": 115,
+  "same_review_case_lookup": true,
+  "same_method_freeze_state": true,
+  "original_packet_hashes_preserved": true,
+  "original_execution_inputs_preserved": 54,
+  "summary_transition_changes": 3,
+  "boundary_wording_changes": 380,
+  "segment_scope_contexts_added": 380,
+  "numerical_method_changed": false
+}

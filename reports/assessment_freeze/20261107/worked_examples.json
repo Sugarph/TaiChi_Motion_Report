@@ -1,0 +1,60 @@
+[
+  {
+    "review_case": "R03",
+    "case_id": "P01_20231124_1334_to_20231124_1355",
+    "component": "right_elbow",
+    "episodes": [],
+    "retained_seconds": 0.0
+  },
+  {
+    "review_case": "R05",
+    "case_id": "P01_20231124_1355_to_20231124_1334",
+    "component": "right_wrist_x",
+    "episodes": [
+      {
+        "scenario": "confirmed",
+        "case_id": "P01_20231124_1355_to_20231124_1334",
+        "segment": "12",
+        "component": "right_wrist_x",
+        "window": "2.0",
+        "start": "142.1",
+        "end": "143.1",
+        "direction": "positive",
+        "signed_mean_min": "0.14044428467750414",
+        "signed_mean_max": "0.27175567150115953",
+        "source_status": "no_audited_cut_in_local_support",
+        "matching_status": "unchanged_tested_map_agreement_not_ground_truth"
+      }
+    ],
+    "retained_seconds": 1.0
+  },
+  {
+    "review_case": "R06",
+    "case_id": "P02_20231124_1340_to_20231124_1346",
+    "component": "right_elbow",
+    "episodes": [
+      {
+        "scenario": "confirmed",
+        "case_id": "P02_20231124_1340_to_20231124_1346",
+        "segment": "7",
+        "component": "right_elbow",
+        "window": "2.0",
+        "start": "105.30000000000001",
+        "end": "106.69999999999999",
+        "direction": "negative",
+        "signed_mean_min": "-16.976326601989",
+        "signed_mean_max": "-12.819699920581094",
+        "source_status": "no_audited_cut_in_local_support",
+        "matching_status": "unchanged_tested_map_agreement_not_ground_truth"
+      }
+    ],
+    "retained_seconds": 1.3999999999999773
+  },
+  {
+    "review_case": "R07",
+    "case_id": "P01_20231124_1355_to_20231124_1334",
+    "component": "right_wrist_y",
+    "episodes": [],
+    "retained_seconds": 0.0
+  }
+]

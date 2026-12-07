@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-07",
+  "purpose": "Combined November 11 assessment and reviewed S3 findings",
+  "reviewed_pr": 4,
+  "reviewed_head": "45ac7f00df49ffa4a6b5c647d74c0cd1aebd9a23",
+  "merge_commit": "d57d9aed0594696ebb0e3ac30e38e8ed73de5303",
+  "previous_presentation_revision": "ef8cc8e",
+  "historical_manifests_preserved": [
+    "reports/assessment_freeze/20261107/artifact_manifest.json",
+    "reports/assessment_freeze/20261107/presentation_revision_20261107.json"
+  ],
+  "sha256": {
+    "docs/weeks/2026-11-06_assessment-s3/presentation_material_2026-11-11.md": "42411ef7dace557a009cd8f4fd05fef17781ddd30f497465993fc9a8807a2efc",
+    "docs/weeks/2026-11-06_assessment-s3/presentation_script_2026-11-11.txt": "67eacad05ce2c9c9d0257aa8266ea68b8e8ffc70208d3b4b190136b21f547500"
+  },
+  "validation": {
+    "full_suite": {
+      "passed": 1543,
+      "skipped": 1,
+      "warnings": 63,
+      "seconds": 369.09,
+      "command": "PYTHONPATH=src; outputs/laptop-setup-2026-10-01/test.ps1 tests --tb=short"
+    },
+    "initial_run": {
+      "passed": 1541,
+      "failed": 2,
+      "skipped": 1,
+      "cause": "Windows default temporary path length; both passed individually and in full short-path rerun"
+    },
+    "s3_tests_passed": 126,
+    "independent_review": "No blocking findings",
+    "native_energy_json": "exact match",
+    "source_censoring_json": "exact match",
+    "timing_json": "exact match excluding raw-byte hashes; normalized hashes identical",
+    "checked_local_links": 76,
+    "slide_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "historical_nonpresentation_hashes_unchanged": 13,
+    "production_changes": false,
+    "new_scientific_experiments": false,
+    "text_feedback_implemented": false,
+    "canva_edited": false
+  }
+}

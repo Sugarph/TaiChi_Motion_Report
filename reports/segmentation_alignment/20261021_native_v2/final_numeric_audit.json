@@ -1,0 +1,8 @@
+{
+  "cases": 19,
+  "cells": 3762,
+  "scalar_checks": 118404,
+  "status": "passed",
+  "script_sha256": "2d7f2b4b070aefaf20c3a2179b4497cc42ac29e33b34df17adfc006c41279861",
+  "scope": "independent recalculation from full saved grids/raw paths: counts, timing mean/p95/max with and without observation support, every success threshold, raw backward steps/joins/occupancy, S0 map changes, paired policy errors"
+}

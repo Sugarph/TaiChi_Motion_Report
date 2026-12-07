@@ -1,0 +1,15 @@
+{
+  "whole_replayed": 380,
+  "component_intervals": 380,
+  "emitted_episodes": 118,
+  "intervals_with_episodes": 88,
+  "emitted_component_seconds": 167.1999999999999,
+  "denominator_component_seconds": 3598.7999999999997,
+  "note": "Descriptive reporting eligibility only; not accuracy, independent events or established reliable feedback",
+  "bulk_hashes": {
+    "real/P01_20231124_1334_to_20231124_1355.json": "39b9c1a63527760b4d19ada965b7a35f5e6b2cebf20021354ed301c3d756f7ef",
+    "real/P01_20231124_1355_to_20231124_1334.json": "7b292ad4df55e5bf6b4e171a832dea3c9865e05ac1b9417eb071cbe71e34f9f6",
+    "real/P02_20231124_1340_to_20231124_1346.json": "0252b1de055d3bbe5f1ef061753773ab6e0dc7231a97a716d6fce069d2443063",
+    "real/P02_20231124_1346_to_20231124_1340.json": "dc6f4b682774427364bb76d4ee0b3bbfeb940188a55a76ac21abdce9374b8196"
+  }
+}

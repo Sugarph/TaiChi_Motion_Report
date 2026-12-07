@@ -1,0 +1,35 @@
+{
+  "status": "first_paper_material_batch",
+  "study_commit": "fe51f49",
+  "study_generation": "reports/segmentation_alignment/20261021_native_v2",
+  "source_assets_sha256": {
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/all_cells.csv": "5a844b3867761c80365ec47415d3aab3f0cfa9f0e99bd3dc812f877f8f95e8ba",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/mechanism_ablations.csv": "cf414761a274d2229998882952f3bac45da9c22b03f522ef784c92ace6a5b57f",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/noise_realizations.csv": "1d9a7f9deb76941b5f3f4c631dfaa1af7e48f197dc830657852d2c39ee3d3c01",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/P01_mapping_curves.png": "0d6d09b75840ba065fc1c0d1e195ab16c0fa598ea7634277adcd55486d54395f",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/P01_map_change.png": "04444797683b0d1593b9e9a40022c212796146b08ed48e6ae8c59b0f9c60c7b7",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/paired_timing_delta.png": "d72ab4d8adda021e58cc55a2464f70195efb634b821a53a336117ee83389cb3f",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/runtime.csv": "a2532d571182cfbd8860076220252bec800f0ceac97ccf41151614aa7ace2e91",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/scope_ambiguity.png": "2c57f9e2e2341176e882380bf08b8af4785613dac09e74b191bf0c3b71273950",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/scope_ambiguity_real.csv": "f8346446ef3e0ce2160a78bf31dd16cb6c54e561577c008a682784d4a7adb625",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/table_A_segments.csv": "8f66736476384244304b3d9faaeb0781194058eff299f5ea418b67892df9a2ca",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/table_B_source.csv": "b43e580476c3dae8da589c85fa5c25e458e941d90d30f4e935ed836fb46a2a88",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/table_B_source_family.csv": "fbc6747b08695ee181613f847110879226934edebfb07248bdf5f0b5fe3ba67c",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/table_B_timing_matrix.csv": "97a6aaed25f61ed2c577028695346f2546aa9b16b743641a497ac367ae8d639c",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/table_C_real_pairs.csv": "2bfb1633c190a98e999fc61a8fdd3898ff408cd823d7766ca91ded6951d398d9",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/timing_mae.png": "f93b768485bc2709d8cb12e548876d5636a6caca4d56183718043ae39f6fdffc",
+    "reports/segmentation_alignment/20261021_native_v2/consolidated/manifest.json": "236ceaaf38cf0ee93e5cae58b71a10a8678b3d6b9d54ed0bf0e572edfeb9fa98",
+    "reports/segmentation_alignment/20261021_native_v2/frozen_configuration.json": "7066abb4f4eae42866f4d3aefe551fb952e3e3d963bef7d4aece4c2f851ed9fd",
+    "reports/segmentation_alignment/20261021_native_v2/closeout_verification.json": "87579e36296b80fb09d3c2baa6ef81c4283e1dfe3149995d91c1f19571a4663e",
+    "reports/segmentation_alignment/20261021_native_v2/final_numeric_audit.json": "4b3087cc0b5c665769a1a78f250d292bc877801eaa3e44723795a7c72022e8c9"
+  },
+  "exporter_sha256": "9cad6fd16ad9bc2eabda79bf8982552a6a9215a514b82212005f83d093242db1",
+  "generated_assets_sha256": {
+    "table_1_control_timing.csv": "4c25b716391fdf1997522c088f307525d4520b5504c551840c4149b49105f2ca",
+    "table_2_paired_observed_change.csv": "fd9e7949267f7a516419622b9d581ef48ecd4681c13234fdd7ec49da71c6934b",
+    "table_3_mechanism_checks.csv": "c6b5edf1c888bf23020457d6f408edb7e50f4b3f58e2643f2bb77a824509bf5d",
+    "table_4_real_S3_map_change.csv": "794b79265e880594f6581fbcd116b47bfd7c5c7a090084eeff5330d02a0b07eb",
+    "tables.md": "95a8a129c27966f20905940dc88b6ae0d3e122c415964b084d3c1ef288990391"
+  },
+  "note": "Editorial subsets only; no new experiments or independent samples. Raw data and weights are not distributed."
+}

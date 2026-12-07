@@ -1,0 +1,15 @@
+{
+  "full_suite": {
+    "passed": 1442,
+    "skipped": 1,
+    "warnings": 63,
+    "seconds": 379.39,
+    "log": "outputs/continuity_audit_tests.log",
+    "sha256": "a53aa903861e89d41f2eac6e86a60e2c90be9f71abc1e83f1b54826e3137a2e6"
+  },
+  "no_removal_report_reconstructions": 760,
+  "scenario_rows_conserved": 1520,
+  "protected_map_report_files": 8,
+  "independent_review": "No critical or important findings; classification and exposure calculations checked. No deferred review issues.",
+  "limitations": "Screening is not exhaustive; source continuity judgments are assistant-reviewed, not expert labels. Exposure is not causal error and excludes full preprocessing/global dependency propagation."
+}

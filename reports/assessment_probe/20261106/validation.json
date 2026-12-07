@@ -1,0 +1,20 @@
+{
+  "test_command": ".venv/Scripts/python.exe -m pytest -q --basetemp D:/tc-probe-full-20261106",
+  "passed": 1430,
+  "skipped": 1,
+  "warnings": 63,
+  "elapsed_seconds": 334.15,
+  "log": "outputs/assessment_probe_full_tests.log",
+  "log_sha256": "21198875ad5edb72700d4a3b17374433364ed765d8b730ebf8220be6f8ead1b5",
+  "markdown_documents_checked": 7,
+  "broken_local_links": [],
+  "metric_rows": {
+    "extension_metrics.csv": 1152,
+    "fault_metrics.csv": 1920,
+    "real_metrics.csv": 760,
+    "regression_metrics.csv": 1920
+  },
+  "note": "Software tests and integrity checks do not establish assessment accuracy.",
+  "partial_snapshot_rows": 384,
+  "partial_snapshot_cases": 23
+}

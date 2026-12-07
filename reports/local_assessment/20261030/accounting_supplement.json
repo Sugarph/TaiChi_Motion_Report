@@ -1,0 +1,26 @@
+{
+  "report_source_sha256": "f6c06e51684484f9d1c9012421a9505cf600c094896444c90e4d27264707374e",
+  "frozen_protocol_sha256": "ee976495587aa476738cb91c8862809a61eef3767a200871cb3d7432ab084d58",
+  "omitted_import_supplement": {
+    "path": "scripts/reference_relative_assessment.py",
+    "sha256": "148176de5bee738d1347bbca258d697717bcf43a1208b14184e1df074035b062",
+    "base_identical": "47387e3"
+  },
+  "real_component_seconds": 3598.7999999999997,
+  "real_partition": {
+    "emitted_seconds": 167.1999999999999,
+    "total_boundary_seconds": 744.3999999999999,
+    "invalid_seconds": 15.199999999999974,
+    "sensitive_seconds": 1721.9999999999998,
+    "insufficient_seconds": 0.0,
+    "mixed_seconds": 931.0,
+    "short_candidate_seconds": 19.000000000000178
+  },
+  "unrepresented_boundary_seconds": 9.600000000000023,
+  "explanation": "Preserve original exports; add off-grid boundary remainder as unassessed and use actual admitted center-bin unions for control denominators. Counts, source, predictions and frozen parameters unchanged.",
+  "limitations": [
+    "Preservation CSV is joint-valid-sample MAE, not duration-weighted continuous-support error.",
+    "Truth unknown clipping may split predictions; original counts retained. Current controls have zero unknown predicted time.",
+    "B review supports broad context, not exact episode correspondence."
+  ]
+}

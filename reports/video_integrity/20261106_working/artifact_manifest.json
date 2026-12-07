@@ -1,0 +1,28 @@
+{
+  "note": "Exact compact audit artifacts and source bytes; living docs are versioned in Git.",
+  "files": {
+    "docs/weeks/2026-11-06_assessment-s3/continuity_audit_plan.md": "7fd43ca0dd9079055955c922967c978051248c2a194ac5fa3d769340ac6c51f2",
+    "reports/video_integrity/20261106_working/1355_detail.jpg": "af2457320358bb0617f028379664ed870c1c7fe2647b370546fdf3af6aa85a31",
+    "reports/video_integrity/20261106_working/20231124_1334_01.jpg": "f09d5f923cd9a6694c3ffff6dbaaacf01adc48fa07ada28a43e7dd3fdfc27369",
+    "reports/video_integrity/20261106_working/20231124_1334_02.jpg": "15c37bb6abfe50cbaa596b26b4f8d7aa713c0fe34a032891f547a45f934a06f4",
+    "reports/video_integrity/20261106_working/20231124_1340_01.jpg": "42fcfe0468d1a70fd31c6384fe5552990749beb1bbc8806e8165dd9064245e3d",
+    "reports/video_integrity/20261106_working/20231124_1346_01.jpg": "a13d3be211dece20dc894dd55d7fde3a10161454df41d5c3ce71d3f07ef8dbd6",
+    "reports/video_integrity/20261106_working/20231124_1355_01.jpg": "ec3320e0b03487ea86b447a28d77f951bf5121ab4de71c27c164bc5487ef5fa3",
+    "reports/video_integrity/20261106_working/assessment_exposure.csv": "7467c1a0e4e96d544b4a17511cdf8ac8a8197e3dabda546e3d2ce7867093dc07",
+    "reports/video_integrity/20261106_working/assessment_summary.csv": "536b8d3026d7d1d20f1fa74ca6a2e266b2ea17ebb9ad24385cd2d155c7884295",
+    "reports/video_integrity/20261106_working/candidates.csv": "73d260c60dbc1a1236ad563257d9bc38d97bb0bb8d46d4eaaaafadaf7a8d2452",
+    "reports/video_integrity/20261106_working/frame_screen.csv": "b73f0af0c5f964e8be27f04781732e44a926644bcfdf4566dac9705f012ffa0c",
+    "reports/video_integrity/20261106_working/impact_verification.json": "175e676dd1b0145f5e0fd0639d14aa3d0dda6f9641e73b08f281cf6e08402637",
+    "reports/video_integrity/20261106_working/mapping_steps.csv": "5caa9a1898f7c0d654a9e13275109044bbe770fc473504cd980a3eb38fb6f970",
+    "reports/video_integrity/20261106_working/README.md": "a4769637887ea3976a67257376351b7f146240249e8f0e8327bbdb831db54377",
+    "reports/video_integrity/20261106_working/review_assessment_exposure.csv": "eb16e83313e3a06b31ba12b67fefaf878f9ca9864bc518d151fa599c69e9861c",
+    "reports/video_integrity/20261106_working/review_case_exposure.csv": "99b45cc9996d122dbf146526568927116133498a0ecf3d38c1484b21593828e2",
+    "reports/video_integrity/20261106_working/reviewed_candidates.csv": "652d4fed6e079a8c4c9632268537fc7d11aca6ec86164035f7e22629f1c9ae3c",
+    "reports/video_integrity/20261106_working/scan.json": "6454f1765a190eae3a15996e00fe6ae921acc467d824bb14a3eec9e8d3905491",
+    "reports/video_integrity/20261106_working/synthetic_window_exposure.csv": "52e2c6ac158dc87581211ebbaef7730649a8dc957cf90d0f454de80b59f165c0",
+    "reports/video_integrity/20261106_working/validation.json": "db2adb3b5282d605acbebba69e6afc9ddad7d457953f5cb914a5a2c031caf39c",
+    "scripts/continuity_audit.py": "1b64cfe00779de4259e790960bc7326409e9bef67004a74fcc0996a7e30edd30",
+    "scripts/continuity_impact.py": "b2b2ebbf5475a7cf942715eeea138c193692ff7a0b6a21067d5b4aa9852b8a60",
+    "tests/test_continuity_audit.py": "36deaed6e83e50a2675e393cf2b68a5888ecbb0924fe93ece45e0f0e875d0179"
+  }
+}

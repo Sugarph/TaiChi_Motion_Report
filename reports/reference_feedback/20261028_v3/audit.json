@@ -1,0 +1,30 @@
+{
+  "development": {
+    "cases": 38,
+    "measurements": 2584,
+    "maximum_known_angle_error": 3.125144101371694e-08,
+    "maximum_known_position_error": 2.0334417907815725e-10,
+    "invalid_actual_rows": 168,
+    "files_verified": 38,
+    "common_support_verified": true
+  },
+  "reserved": {
+    "cases": 114,
+    "measurements": 7752,
+    "maximum_known_angle_error": 2.7886028569909778e-08,
+    "maximum_known_position_error": 2.775373509389794e-10,
+    "invalid_actual_rows": 472,
+    "files_verified": 114,
+    "common_support_verified": true
+  },
+  "real": {
+    "measurements": 1900,
+    "component_intervals": 380,
+    "statuses": {
+      "no_persistent_direction": 132,
+      "alignment_sensitive": 179,
+      "invalid_correspondence": 68,
+      "stable_under_tested_maps": 1
+    }
+  }
+}

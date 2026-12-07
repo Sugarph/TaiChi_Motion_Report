@@ -1,0 +1,5 @@
+{
+  "report_script_sha256": "cb5287413c77230a38fe9c29c5b996b318245d8e3e6690850e870567a0b00c66",
+  "note": "Post-run analysis; no frozen matching or threshold change. Bulk hashes record closeout files; controlled packet contents compared exactly to CSV.",
+  "legacy_replay_script_sha256": "f5b0ec1f8086b2489edc249e745147200b73997d61c8c3c94efe861b5b04a062"
+}

@@ -1,0 +1,8 @@
+{
+  "bulk_files": 72,
+  "bulk_hashes_verified": true,
+  "frozen_hashes_verified": true,
+  "postprocess_sha256": "c76df26b706385e00260e0eb48d5983186abb01a8f66c63f1ccce2f8159fd998",
+  "review_cases": 8,
+  "note": "Preparation only; no new human review or real accuracy validation"
+}

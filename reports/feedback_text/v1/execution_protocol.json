@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-15",
+  "base_revision": "0b1a562de52673288cbb08000f385aa195013435",
+  "initial_git_status": " M docs/CURRENT.md\n M docs/README.md\n?? docs/weeks/2026-11-13_feedback/\n?? tests/test_feedback_text.py\n",
+  "template_version": "1.0.0",
+  "policy": "source-aware-20261106-confirmed-2s",
+  "scope": "F0-F3 plus technical F5; F4 pending; no slide material",
+  "acceptance": "Zero factual mismatches, 380 exact source copies, 115 messages, unchanged inputs; reader results pending"
+}

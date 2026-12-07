@@ -1,0 +1,24 @@
+[
+  {
+    "window": 1.0,
+    "gates": {
+      "sustained_recall": false,
+      "native_recovery": true,
+      "native_false": true,
+      "negative_false": true,
+      "outliers": true
+    },
+    "passed": false
+  },
+  {
+    "window": 2.0,
+    "gates": {
+      "sustained_recall": false,
+      "native_recovery": true,
+      "native_false": true,
+      "negative_false": true,
+      "outliers": true
+    },
+    "passed": false
+  }
+]

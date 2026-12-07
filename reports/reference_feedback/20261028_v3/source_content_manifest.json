@@ -1,0 +1,127 @@
+{
+  "scripts/reference_relative_assessment.py": {
+    "execution_bytes_sha256": "148176de5bee738d1347bbca258d697717bcf43a1208b14184e1df074035b062",
+    "lf_content_sha256": "148176de5bee738d1347bbca258d697717bcf43a1208b14184e1df074035b062",
+    "git_index_lf_sha256": "148176de5bee738d1347bbca258d697717bcf43a1208b14184e1df074035b062"
+  },
+  "src/taichi_motion/alignment/__init__.py": {
+    "execution_bytes_sha256": "7baa55aa3bb320564b66ed7346e7a8bac6509bd208638f5ee1081e1d20c5e435",
+    "lf_content_sha256": "850791a32cde1956ebef04cea30f77327bd07f5fac632f28c9b06f11b2fe060f",
+    "git_index_lf_sha256": "850791a32cde1956ebef04cea30f77327bd07f5fac632f28c9b06f11b2fe060f"
+  },
+  "src/taichi_motion/alignment/assessment.py": {
+    "execution_bytes_sha256": "6f306bbb9486451d422716400f9f9cafefb410f6b5c4e6beb866ef61ab55fd53",
+    "lf_content_sha256": "6f306bbb9486451d422716400f9f9cafefb410f6b5c4e6beb866ef61ab55fd53",
+    "git_index_lf_sha256": "6f306bbb9486451d422716400f9f9cafefb410f6b5c4e6beb866ef61ab55fd53"
+  },
+  "src/taichi_motion/alignment/baseline_experiment.py": {
+    "execution_bytes_sha256": "e1d7e9505a48b601dd11c660c97a998cb330c88ea735532d64c2dcc9adcd19b3",
+    "lf_content_sha256": "5a31e02e0dd58e13cc549df23e2c45174b903221e414cf002b23d7f819365a74",
+    "git_index_lf_sha256": "5a31e02e0dd58e13cc549df23e2c45174b903221e414cf002b23d7f819365a74"
+  },
+  "src/taichi_motion/alignment/baselines.py": {
+    "execution_bytes_sha256": "ccb8c57147dd9c96b77aa0c4ba9bdec3960906fd0e20c12efa4be4882a624f26",
+    "lf_content_sha256": "d71fea728a902011c826ec37ef2d9ce0014e74356f4c6810e188371bc6a35cf3",
+    "git_index_lf_sha256": "d71fea728a902011c826ec37ef2d9ce0014e74356f4c6810e188371bc6a35cf3"
+  },
+  "src/taichi_motion/alignment/deviation.py": {
+    "execution_bytes_sha256": "d658c7b789b1542727356f6bcbbfa98cfbbc19e35c2e0d6b47b4989842182545",
+    "lf_content_sha256": "c68fe5013466cd2e1d231f00c160e18425d7f953c98cf7d291da222c24b25a28",
+    "git_index_lf_sha256": "c68fe5013466cd2e1d231f00c160e18425d7f953c98cf7d291da222c24b25a28"
+  },
+  "src/taichi_motion/alignment/deviation_experiment.py": {
+    "execution_bytes_sha256": "7fa6ce65c00952e243f57466ad7feb4f8aaba82f0eee6c93b862e99cb6171b00",
+    "lf_content_sha256": "9042987b1780820d37f025aca7dbc7a95cae998877555b2ee6168a76631561a6",
+    "git_index_lf_sha256": "9042987b1780820d37f025aca7dbc7a95cae998877555b2ee6168a76631561a6"
+  },
+  "src/taichi_motion/alignment/evidence.py": {
+    "execution_bytes_sha256": "0c442b6e4c796d5df583808c9c41b8c4009b6beb895c17f1d262f456cb7ef8b2",
+    "lf_content_sha256": "25982d4cdaa6991c78ed74ef25b1f69a870bb1117e1a355c308cdd9f0a3329d7",
+    "git_index_lf_sha256": "25982d4cdaa6991c78ed74ef25b1f69a870bb1117e1a355c308cdd9f0a3329d7"
+  },
+  "src/taichi_motion/alignment/features.py": {
+    "execution_bytes_sha256": "33765ba2ed9e7476c740094a6d5cd346f374ae92ce5f8fe9ee1d8e10887e7fed",
+    "lf_content_sha256": "d833900656205a927e98da703eab51c0f89c273c7d66624d1021c2873be1529a",
+    "git_index_lf_sha256": "d833900656205a927e98da703eab51c0f89c273c7d66624d1021c2873be1529a"
+  },
+  "src/taichi_motion/alignment/reference_feedback.py": {
+    "execution_bytes_sha256": "b6b3c1454ecc0ea423d01e9d912d0b7980ed70b7a0d948bc288e1905bfe137e2",
+    "lf_content_sha256": "b6b3c1454ecc0ea423d01e9d912d0b7980ed70b7a0d948bc288e1905bfe137e2",
+    "git_index_lf_sha256": "b6b3c1454ecc0ea423d01e9d912d0b7980ed70b7a0d948bc288e1905bfe137e2"
+  },
+  "src/taichi_motion/alignment/reference_feedback_study.py": {
+    "execution_bytes_sha256": "3b7d024bec020d7031c173a785f941c5fc0a0eb59a7be651b3064a76cfcdb35a",
+    "lf_content_sha256": "3b7d024bec020d7031c173a785f941c5fc0a0eb59a7be651b3064a76cfcdb35a",
+    "git_index_lf_sha256": "3b7d024bec020d7031c173a785f941c5fc0a0eb59a7be651b3064a76cfcdb35a"
+  },
+  "src/taichi_motion/alignment/reference_scope.py": {
+    "execution_bytes_sha256": "b9e5b9ee0aabd2d441e946e23eb686803b1e91a5796eda7c9327cb4bd45073e0",
+    "lf_content_sha256": "d52530290f8a224fc09e6667f1fbad554f33056d2334ea1c8465a46f615943e8",
+    "git_index_lf_sha256": "d52530290f8a224fc09e6667f1fbad554f33056d2334ea1c8465a46f615943e8"
+  },
+  "src/taichi_motion/alignment/reference_scope_experiment.py": {
+    "execution_bytes_sha256": "47ba4d9106d7909e09b36237fbaaca4972d6aa23577709ecf9f72adfd5da0881",
+    "lf_content_sha256": "5fe30d9354f70a183c5fa818bb8a8ff293c56d7ade92b423241219f4e7bad72b",
+    "git_index_lf_sha256": "5fe30d9354f70a183c5fa818bb8a8ff293c56d7ade92b423241219f4e7bad72b"
+  },
+  "src/taichi_motion/alignment/segment_motion.py": {
+    "execution_bytes_sha256": "677e72d5da0f2dcf62fb435b3fab38c30acb28dde92f1c813876590e74e47862",
+    "lf_content_sha256": "ccf2b17e1f63bf0394259b2683856ddaff6d7d57e5fe112ccf633769920ddce8",
+    "git_index_lf_sha256": "ccf2b17e1f63bf0394259b2683856ddaff6d7d57e5fe112ccf633769920ddce8"
+  },
+  "src/taichi_motion/alignment/segment_motion_experiment.py": {
+    "execution_bytes_sha256": "66f7da42154947501a132765ab981889a2143d77fbed737ba60ad489d16fa8a8",
+    "lf_content_sha256": "56c8cb7bd938cf8c4bbc6e65ecdbf68b955251a250deec2b2f03a1cbc53d268a",
+    "git_index_lf_sha256": "56c8cb7bd938cf8c4bbc6e65ecdbf68b955251a250deec2b2f03a1cbc53d268a"
+  },
+  "src/taichi_motion/alignment/segment_motion_report.py": {
+    "execution_bytes_sha256": "1ab49a2bb525120f28eed96e522c9f590ea15e1c4cdc16a84bb84f34daf17bc4",
+    "lf_content_sha256": "eab52c988c3864212db2b15160d124a32101f8ba306978b2fcd8790513329a87",
+    "git_index_lf_sha256": "eab52c988c3864212db2b15160d124a32101f8ba306978b2fcd8790513329a87"
+  },
+  "src/taichi_motion/alignment/segmented_tcc.py": {
+    "execution_bytes_sha256": "f5e61c14d4d4097ed0d7f9f2854ba85e17e1900f63e71156c75e3627cee2a9a3",
+    "lf_content_sha256": "1afd89d1daa15a34a227d3ab825c12fd989bd1370ed26a7267df2955ff9a0457",
+    "git_index_lf_sha256": "1afd89d1daa15a34a227d3ab825c12fd989bd1370ed26a7267df2955ff9a0457"
+  },
+  "src/taichi_motion/alignment/segmented_tcc_experiment.py": {
+    "execution_bytes_sha256": "4486e3f9e5f914c101e1968f752467ea3e0a3e1f928b1d3c7d08e7512ff5d0b1",
+    "lf_content_sha256": "8987813dd87935dd270e9f76e46bef542ffb185ac030d6e67134bfada288b2cd",
+    "git_index_lf_sha256": "8987813dd87935dd270e9f76e46bef542ffb185ac030d6e67134bfada288b2cd"
+  },
+  "src/taichi_motion/alignment/study.py": {
+    "execution_bytes_sha256": "07dabaef7c6a6a02b4f04b625930c067f5f394abfbbe3844933463a6f3179049",
+    "lf_content_sha256": "07dabaef7c6a6a02b4f04b625930c067f5f394abfbbe3844933463a6f3179049",
+    "git_index_lf_sha256": "07dabaef7c6a6a02b4f04b625930c067f5f394abfbbe3844933463a6f3179049"
+  },
+  "src/taichi_motion/alignment/study_controls.py": {
+    "execution_bytes_sha256": "2c25134b6d87734d5f098820d9de299a4d582c4907e03ed10ece9bd56fde0440",
+    "lf_content_sha256": "2c25134b6d87734d5f098820d9de299a4d582c4907e03ed10ece9bd56fde0440",
+    "git_index_lf_sha256": "2c25134b6d87734d5f098820d9de299a4d582c4907e03ed10ece9bd56fde0440"
+  },
+  "src/taichi_motion/alignment/study_metrics.py": {
+    "execution_bytes_sha256": "8fadfa8fb30b38bb8e0e6548083dac0bb667629fd2429b413a55d497ce8c66a8",
+    "lf_content_sha256": "8fadfa8fb30b38bb8e0e6548083dac0bb667629fd2429b413a55d497ce8c66a8",
+    "git_index_lf_sha256": "8fadfa8fb30b38bb8e0e6548083dac0bb667629fd2429b413a55d497ce8c66a8"
+  },
+  "src/taichi_motion/alignment/tcc.py": {
+    "execution_bytes_sha256": "fa4af82d93509b8caaeb7dd16e776e07c77546f41df52c989f6500404ab8c395",
+    "lf_content_sha256": "023b63c96487ad732076f242af3ab3e347ab44bc92da7b103b97217140f5fff0",
+    "git_index_lf_sha256": "023b63c96487ad732076f242af3ab3e347ab44bc92da7b103b97217140f5fff0"
+  },
+  "src/taichi_motion/alignment/tcc_checkpoint.py": {
+    "execution_bytes_sha256": "097d1b0ddf3f7fce1fb5921f0f8293dbb4ae8624c3f3722ffc9369f38c5263a2",
+    "lf_content_sha256": "097d1b0ddf3f7fce1fb5921f0f8293dbb4ae8624c3f3722ffc9369f38c5263a2",
+    "git_index_lf_sha256": "097d1b0ddf3f7fce1fb5921f0f8293dbb4ae8624c3f3722ffc9369f38c5263a2"
+  },
+  "src/taichi_motion/alignment/tcc_experiment.py": {
+    "execution_bytes_sha256": "7dbd659ff86372d7f3c479caf038cd46190f8a68f7e490a26552cb7392cc1251",
+    "lf_content_sha256": "18635d917dd873286287c47e959b9b5f2dbf70f3fcc19dbd98ac64e17cdd9e86",
+    "git_index_lf_sha256": "18635d917dd873286287c47e959b9b5f2dbf70f3fcc19dbd98ac64e17cdd9e86"
+  },
+  "src/taichi_motion/analysis/motion_features.py": {
+    "execution_bytes_sha256": "f6156727f6b77fd9dfb9fbce524e24ce7f99c5a6b1cae10ce8fd45ae7fb4fc81",
+    "lf_content_sha256": "3dce096ad9d1eb500fcb0047eaccfa50b0a67bbbba43bf07896f40be17a5644c",
+    "git_index_lf_sha256": "3dce096ad9d1eb500fcb0047eaccfa50b0a67bbbba43bf07896f40be17a5644c"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "superseded; never combine with canonical v3",
+  "files": {
+    "outputs/reference_feedback/20261028/source_snapshot/reference_feedback.py": "c35f5b1543221ed6502c1dbcc308a0504cd541afdfa0990e6801d99448baa2ae",
+    "outputs/reference_feedback/20261028/source_snapshot/reference_feedback_study.py": "7a67b7fbe32263bb4757e6db2680d41774f0779a1929b725f3b1ea956c77faae",
+    "outputs/reference_feedback/20261028/source_snapshot/reference_relative_assessment.py": "13cd2fff5cc46d6e50ac41550cec2ad4aa92784e068280c8865499e080093055",
+    "outputs/reference_feedback/20261028_v2/source_snapshot/reference_feedback.py": "58dacf768a205f77a20027f6cf174e990fbaaa590a88f3323005b5c62276583e",
+    "outputs/reference_feedback/20261028_v2/source_snapshot/reference_feedback_study.py": "d15e310f9253d3391e41dbefc4cbbedaf89b60e470e77f669eb6d07be649f696",
+    "outputs/reference_feedback/20261028_v2/source_snapshot/reference_relative_assessment.py": "297af9237b288ab44be4bde394d69f51e835adb6a5905e31a340d9d31de63069",
+    "reports/reference_feedback/20261028/development/complete.json": "fb5839be8158213ce57c833048f913844b2b2df6536e8bcd97a6a66e0aa06642",
+    "reports/reference_feedback/20261028/development/measurements.csv": "3910da7340a61ae2c6f009e85b6026a0b94787c589092f010eb5c4dd2a23733a",
+    "reports/reference_feedback/20261028/protocol.json": "d85ec7b65e84383647fc0fdeb5ba50a6ae16df874ed296c445df0dcfbc1d7de8",
+    "reports/reference_feedback/20261028_v2/development/complete.json": "419bf9998a926dd5c2731459458c9ac9cbb8e8a0924eb0d4cf9b2b8045492a07",
+    "reports/reference_feedback/20261028_v2/development/measurements.csv": "1d9a3da2f5557b2bf032a108f9b7e3d3edfaf759ea3bf60b3d9d4da3c6eed31c",
+    "reports/reference_feedback/20261028_v2/protocol.json": "984f017bb5369317466cf1dbc03c548f11fdc3ad86dac30d232a357f614a21e9",
+    "reports/reference_feedback/20261028_v2/reserved/measurements.csv": "a4d7dc75896e4249e2bf8e66d04771c78ee9b6b76271090c58d0a5717025aa8b"
+  }
+}

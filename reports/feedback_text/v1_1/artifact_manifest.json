@@ -1,0 +1,13 @@
+{
+  "path_root": "packet directory",
+  "sha256": {
+    "audit.json": "2d185a0569bdd37dfad27e9ddb07e05b0dea8e5edc158739e9885988582184f3",
+    "comparison_to_v1.json": "5e10ca9fff64c3e9c2c1cdc2820639e325382b4203056fac5bbf270c341c414d",
+    "feedback.json": "0423292d34200e6e77876be52e13a6dd2bf43d03429b2eff8fc597f0678a81d2",
+    "feedback.txt": "9f3b4bf4a10fa96e57f14adf6ca0bb53ef97b7e9eb5681b1f0226785ee3b1157",
+    "implementation_manifest.json": "a5787846afc4b4518aa814caa4ed6ec8f883eaa27367aba7118b39830f67e043",
+    "input_inventory.json": "094760b0a4c554dc2e8230012842285e77de18969b1ff1145ed48a59b265d5a4",
+    "README.md": "5b01f54d13206e320416f4d08cb400967866bf05b10b0c93cf1e814f2afd631a",
+    "verification.json": "10c6259a9a5abc019f2e8f02e833978a45b716969d8fcdf0e0763eae9e72c086"
+  }
+}

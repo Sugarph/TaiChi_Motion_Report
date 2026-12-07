@@ -1,0 +1,33 @@
+{
+  "source_hashes": {
+    "scripts\\run_segmentation_alignment_study.py": "d16fdd826f21845d606343d28072f771d56395f8e2f733ce2f7c5aaf73dd50f6",
+    "src\\taichi_motion\\alignment\\assessment.py": "6f306bbb9486451d422716400f9f9cafefb410f6b5c4e6beb866ef61ab55fd53",
+    "src\\taichi_motion\\alignment\\baselines.py": "ccb8c57147dd9c96b77aa0c4ba9bdec3960906fd0e20c12efa4be4882a624f26",
+    "src\\taichi_motion\\alignment\\baseline_experiment.py": "e1d7e9505a48b601dd11c660c97a998cb330c88ea735532d64c2dcc9adcd19b3",
+    "src\\taichi_motion\\alignment\\deviation.py": "d658c7b789b1542727356f6bcbbfa98cfbbc19e35c2e0d6b47b4989842182545",
+    "src\\taichi_motion\\alignment\\deviation_experiment.py": "7fa6ce65c00952e243f57466ad7feb4f8aaba82f0eee6c93b862e99cb6171b00",
+    "src\\taichi_motion\\alignment\\evidence.py": "0c442b6e4c796d5df583808c9c41b8c4009b6beb895c17f1d262f456cb7ef8b2",
+    "src\\taichi_motion\\alignment\\features.py": "33765ba2ed9e7476c740094a6d5cd346f374ae92ce5f8fe9ee1d8e10887e7fed",
+    "src\\taichi_motion\\alignment\\reference_scope.py": "b9e5b9ee0aabd2d441e946e23eb686803b1e91a5796eda7c9327cb4bd45073e0",
+    "src\\taichi_motion\\alignment\\reference_scope_experiment.py": "47ba4d9106d7909e09b36237fbaaca4972d6aa23577709ecf9f72adfd5da0881",
+    "src\\taichi_motion\\alignment\\segmented_tcc.py": "f5e61c14d4d4097ed0d7f9f2854ba85e17e1900f63e71156c75e3627cee2a9a3",
+    "src\\taichi_motion\\alignment\\segmented_tcc_experiment.py": "4486e3f9e5f914c101e1968f752467ea3e0a3e1f928b1d3c7d08e7512ff5d0b1",
+    "src\\taichi_motion\\alignment\\segment_motion.py": "677e72d5da0f2dcf62fb435b3fab38c30acb28dde92f1c813876590e74e47862",
+    "src\\taichi_motion\\alignment\\segment_motion_experiment.py": "66f7da42154947501a132765ab981889a2143d77fbed737ba60ad489d16fa8a8",
+    "src\\taichi_motion\\alignment\\segment_motion_report.py": "1ab49a2bb525120f28eed96e522c9f590ea15e1c4cdc16a84bb84f34daf17bc4",
+    "src\\taichi_motion\\alignment\\study.py": "07dabaef7c6a6a02b4f04b625930c067f5f394abfbbe3844933463a6f3179049",
+    "src\\taichi_motion\\alignment\\study_controls.py": "2c25134b6d87734d5f098820d9de299a4d582c4907e03ed10ece9bd56fde0440",
+    "src\\taichi_motion\\alignment\\study_metrics.py": "8fadfa8fb30b38bb8e0e6548083dac0bb667629fd2429b413a55d497ce8c66a8",
+    "src\\taichi_motion\\alignment\\tcc.py": "fa4af82d93509b8caaeb7dd16e776e07c77546f41df52c989f6500404ab8c395",
+    "src\\taichi_motion\\alignment\\tcc_checkpoint.py": "097d1b0ddf3f7fce1fb5921f0f8293dbb4ae8624c3f3722ffc9369f38c5263a2",
+    "src\\taichi_motion\\alignment\\tcc_experiment.py": "7dbd659ff86372d7f3c479caf038cd46190f8a68f7e490a26552cb7392cc1251",
+    "src\\taichi_motion\\alignment\\__init__.py": "7baa55aa3bb320564b66ed7346e7a8bac6509bd208638f5ee1081e1d20c5e435",
+    "src\\taichi_motion\\segmentation\\changepoint.py": "f55b91e6c53227a9d3878c287fa0c4426506edd0afe0a2e3f16af638de7b33ca",
+    "src\\taichi_motion\\segmentation\\comparison.py": "6bf3e33e6f701edab169f6e58d435b5ad6078c2d2e5e44e2575e7bfd118a1c34",
+    "src\\taichi_motion\\segmentation\\experiment.py": "7631b7cf39d8fa12ebcf44e2ab53156821f35d5892430b5843bd3c67dc7866f7",
+    "src\\taichi_motion\\segmentation\\refinement.py": "7df53053bb43159b8524fe880f5db60477c11905da6101748216a33b7c15b37f",
+    "src\\taichi_motion\\segmentation\\study.py": "96b199de076f9c44b6cf3225356751d4faafac9170e9bb06435fa58dc13cab4f",
+    "src\\taichi_motion\\segmentation\\__init__.py": "5b706adff024535f76ce160d05e4dc9644720c7bcc7eca666009789c3a98d5d9"
+  },
+  "cases": 1
+}

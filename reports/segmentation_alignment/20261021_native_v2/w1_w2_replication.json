@@ -1,0 +1,10 @@
+{
+  "W1_equal_parsed_rows_or_gzip": {
+    "alignment_metrics.csv": true,
+    "boundary_stability.csv": true,
+    "mapping_traces.csv.gz": true
+  },
+  "W2_rows_equal": true,
+  "W2_rows": 17,
+  "limitations": "W1 features/evidence not pose-coordinate noise; W2 16D explicit-DTW fixture only, no TCC claim"
+}

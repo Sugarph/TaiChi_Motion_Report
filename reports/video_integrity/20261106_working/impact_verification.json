@@ -1,0 +1,16 @@
+{
+  "protected": {
+    "outputs/assessment_probe/20261106/real/P01_20231124_1334_to_20231124_1355.json": "618ad554aebf9a094dfd1d0e04ebbcde132b58aa81f0180cce0d51a7e949e6d2",
+    "outputs/reference_feedback/20261028_v3/real/P01_20231124_1334_to_20231124_1355/maps.npz": "bcc857571bcd8dd20906b44f42fcfba1911bdafc9ca4ff8ee6080251b2510b34",
+    "outputs/assessment_probe/20261106/real/P01_20231124_1355_to_20231124_1334.json": "54bf55c451835f943b040e119ec941c5a986adfe57c2f87d365f544fd1dcb43a",
+    "outputs/reference_feedback/20261028_v3/real/P01_20231124_1355_to_20231124_1334/maps.npz": "64730d9567bc88b0179c81571e250354fc4ca3b9d6b6bf62b6709485e351a8c6",
+    "outputs/assessment_probe/20261106/real/P02_20231124_1340_to_20231124_1346.json": "addd6ca0b5923de6148a90660f134c7cf05de0a7bf25d196df8829c79dcd03c7",
+    "outputs/reference_feedback/20261028_v3/real/P02_20231124_1340_to_20231124_1346/maps.npz": "328e4b84c355158079161fc1efdb72c9b5789001fb08afbcfacb30a0e084a48d",
+    "outputs/assessment_probe/20261106/real/P02_20231124_1346_to_20231124_1340.json": "05ca1bf9d66dd558852aff44728b4526e67187c7c76de8f6d7705986e4341705",
+    "outputs/reference_feedback/20261028_v3/real/P02_20231124_1346_to_20231124_1340/maps.npz": "9696667f83f83caf5875ca18c0acb7300e843473e58aecab666ff406d4478bd8"
+  },
+  "impact_script_sha256": "b2b2ebbf5475a7cf942715eeea138c193692ff7a0b6a21067d5b4aa9852b8a60",
+  "classified_candidates_sha256": "652d4fed6e079a8c4c9632268537fc7d11aca6ec86164035f7e22629f1c9ae3c",
+  "accounting_verified": true,
+  "note": "Exposure and withholding sensitivity, not measured causal errors. No original results changed."
+}
