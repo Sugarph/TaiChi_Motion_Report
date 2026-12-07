@@ -3,9 +3,8 @@
 Report repository for the final study, presented on 7 December 2026. It holds what we did, what
 we found, and the main code and evidence behind the results.
 
-> Shared with Prof Chen and the 3D group for this report only. No licence is granted yet; please
-> don't pass it on. See [NOTICE.md](NOTICE.md). What was copied from the project's development
-> repository, and what was withheld, is in [PROVENANCE.md](PROVENANCE.md).
+Free to use under the [MIT licence](LICENSE): please credit Sugarph (see
+[Licence and credit](#licence-and-credit)).
 
 ## The question
 
@@ -84,7 +83,9 @@ do not resolve here.
 
 Recordings, participant video and frames, pose tables, time maps and model weights are not
 included. The code can be read and its tests run, but the study cannot be rerun from video.
-[PROVENANCE.md](PROVENANCE.md) lists everything withheld.
+Six video-frame contact sheets in `reports/video_integrity/20261106_working/` are left out, so the
+evidence manifests name some files that are not here. Side studies, review tools and the
+presentation decks are not included either.
 
 ## Running the tests
 
@@ -112,3 +113,16 @@ tests/               tests for the main path
 docs/                method and findings docs, paper materials
 reports/             saved evidence for the results above
 ```
+
+## Licence and credit
+
+Copyright (c) 2026 Sugarph. Released under the [MIT licence](LICENSE): you may use, change and
+share the code, docs and findings, including commercially, as long as you keep the copyright line
+and licence text. If you use or build on this work, please credit it as:
+
+> Sugarph (2026). *Tai Chi motion: local, reference-relative feedback from ordinary video.*
+> https://github.com/Sugarph/TaiChi_Motion_Report
+
+[CITATION.cff](CITATION.cff) has the same reference for GitHub's "Cite this repository" button.
+The licence does not cover the third-party packages the code uses (MediaPipe, PyTorch and others),
+which keep their own licences.
