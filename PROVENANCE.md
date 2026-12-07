@@ -68,7 +68,9 @@ New files, not in the source: `README.md`, `NOTICE.md`, `PROVENANCE.md`, `.gitig
 - **Hashes:** all 417 kept files match the source byte-for-byte, except the one edited doc.
 - **Withheld files:** none of them are present.
 - **Tests:** run with `PYTHONPATH=src` against this copy's own modules (Windows, Python 3.11.9).
-  RESULT_PLACEHOLDER
+  **617 passed**, none failed or skipped, on commit `d20ce9c` with a short `--basetemp`. Under the
+  default temp folder, two conditioning tests hit the Windows path-length limit; they fail the
+  same way in the source repository.
 - **Sensitive strings:** the kept files were searched for user folders, project drive paths,
   OneDrive and Canva links; none were found.
   - Reviewer names appear in six files, kept by decision: the five approved files plus
